@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Headrace enforcement layer configuration (.headrace/enforcement.json)",
+  "description": "Generated from the table of keys of Headrace (headrace rules schema); CONFIG.md describes every key.",
+  "type": "object",
+  "properties": {
+    "enforcement": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "rules": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\". Default: rule_<n>."
+              },
+              "check_type": {
+                "enum": [
+                  "pre-write",
+                  "post-write"
+                ],
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\". Default: required."
+              },
+              "description": {
+                "type": "string",
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\".",
+                "default": ""
+              },
+              "threshold": {
+                "type": "number",
+                "minimum": 0,
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\".",
+                "default": 60
+              },
+              "blocking": {
+                "type": "boolean",
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\".",
+                "default": true
+              },
+              "auto_fix": {
+                "type": "boolean",
+                "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\".",
+                "default": false
+              }
+            },
+            "patternProperties": {
+              "^(?:x-|\\.)": {}
+            },
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "check_type"
+            ]
+          },
+          "description": "CONFIG.md, section \"Enforcement rules (`enforcement.rules`)\". Default: the default enforcement rules."
+        },
+        "enabled": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"Disabling the enforcement layer (`enforcement.enabled`)\".",
+          "default": true
+        },
+        "ignore_patterns": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "[^,\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "[^,\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"Exempt files (`enforcement.ignore_patterns`)\". Default: not set."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"8. Enforcement layer configuration (`enforcement.json`)\". Default: the defaults of its keys."
+    },
+    "safe_write": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "allow_extensions": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "pattern": "^[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:\\.(?:[^./\\\\:\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]|[^./\\\\: ][^./\\\\:]*[^./\\\\:\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])|[^./\\\\:\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000](?:[^./\\\\:]*[^./\\\\:\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])?)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?![^\\n]|\\n)"
+          },
+          "description": "CONFIG.md, section \"Additional extensions `safe_write` can write (`safe_write.allow_extensions`)\". Default: not set."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"Additional extensions `safe_write` can write (`safe_write.allow_extensions`)\". Default: the defaults of its keys. The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+    }
+  },
+  "patternProperties": {
+    "^(?:x-|\\.)": {}
+  },
+  "additionalProperties": false
+}

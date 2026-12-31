@@ -1,0 +1,88 @@
+# Headrace in GitHub Actions: on each pull request, and on each push to a branch, check the files that differ from the
+# base of the change (a pull request: the merge base with its target branch; a push: the commit before the push), keep
+# the SARIF log as an artifact, hand it to code scanning, and fail the job when a file does not pass. When no base can
+# be found (a new branch, a force push whose old commit is gone, a target branch the clone lacks), the whole tree is
+# checked: the changed files are then unknown, and checking all of them misses none. Neither upload decides the job: the last step does, whether the uploads worked or not (a
+# pull request from a fork, code scanning off, an empty log).
+#
+# To adapt (see "Continuous integration" in docs/GUIDE.md of Headrace):
+# - HEADRACE_REPOSITORY: the address of the Headrace repository your team installs from, set as a repository variable;
+# - the Python version, and the branches the workflow runs for;
+# - remove the code scanning step where code scanning is not available for the repository.
+#
+# Copy this file to .github/workflows/headrace.yml in the project to check.
+name: Headrace
+
+on:
+  pull_request:
+  push:
+    branches: ["**"]  # branches only, not tags
+
+permissions:
+  contents: read
+  security-events: write
+
+jobs:
+  headrace:
+    runs-on: ubuntu-latest
+    env:
+      HEADRACE_REPOSITORY: ${{ vars.HEADRACE_REPOSITORY }}
+      PUSH_BEFORE: ${{ github.event.before }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the history, so that the base of the change can be found
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Headrace
+        run: |
+          git clone "$HEADRACE_REPOSITORY" "$RUNNER_TEMP/headrace"
+          cd "$RUNNER_TEMP/headrace"
+          python3 -m pip install .
+
+      - name: Find the base of the change (empty when there is none; the whole tree is then checked)
+        run: |
+          base=""
+          if [ -n "$GITHUB_BASE_REF" ]; then
+            base=$(git merge-base HEAD "origin/$GITHUB_BASE_REF" 2>/dev/null || true)
+          elif [ -n "$PUSH_BEFORE" ] && git cat-file -e "$PUSH_BEFORE^{commit}" 2>/dev/null; then
+            base=$PUSH_BEFORE
+          fi
+          echo "HEADRACE_BASE=$base" >> "$GITHUB_ENV"
+
+      - name: Check the changed files (SARIF)
+        continue-on-error: true  # the verdict is the last step's
+        run: |
+          if [ -n "$HEADRACE_BASE" ]; then
+            headrace check . --base "$HEADRACE_BASE" --format sarif > headrace.sarif
+          else
+            headrace check . --format sarif > headrace.sarif
+          fi
+
+      - name: Keep the SARIF log
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: headrace-sarif
+          path: headrace.sarif
+
+      - name: Hand the log to code scanning
+        if: ${{ !cancelled() && hashFiles('headrace.sarif') != '' }}
+        continue-on-error: true  # a pull request from a fork, or code scanning off, must not decide the job
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: headrace.sarif
+          category: headrace
+
+      - name: Check the changed files (log)
+        if: ${{ !cancelled() }}
+        run: |
+          if [ -n "$HEADRACE_BASE" ]; then
+            headrace check . --base "$HEADRACE_BASE" --plain
+          else
+            headrace check . --plain
+          fi

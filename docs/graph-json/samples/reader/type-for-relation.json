@@ -1,0 +1,41 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "generator": "other-tool"
+  },
+  "nodes": [
+    {
+      "id": "x.py",
+      "label": "x.py"
+    },
+    {
+      "id": "y.py",
+      "label": "y.py"
+    },
+    {
+      "id": "z.py",
+      "label": "z.py"
+    }
+  ],
+  "links": [
+    {
+      "source": "x.py",
+      "target": "y.py",
+      "type": "imports"
+    },
+    {
+      "source": "y.py",
+      "target": "x.py",
+      "type": "imports"
+    },
+    {
+      "source": "y.py",
+      "target": "z.py"
+    },
+    {
+      "source": "z.py",
+      "target": "y.py"
+    }
+  ]
+}

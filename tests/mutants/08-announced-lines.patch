@@ -1,0 +1,16 @@
+Behaviour: a changed line is held to no pattern, every one is stray (guard 2, line patterns)
+Tests: tests/test_announced_changes.py
+
+diff --git a/tests/conformance/announced.py b/tests/conformance/announced.py
+index 51f9159c..2b899383 100644
+--- a/tests/conformance/announced.py
++++ b/tests/conformance/announced.py
+@@ -63,7 +63,7 @@ def stray_lines(before: str, after: str, entries: List[Dict]) -> List[str]:
+     changed = [("-", line) for line in _in_order(before, old - new)] + \
+         [("+", line) for line in _in_order(after, new - old)]
+     return [sign + text for sign, text in changed
+-            if allowed[sign] is not None and not any(p.search(text) for p in allowed[sign])]
++            if allowed[sign] is not None and not any(p.match(text) and False for p in allowed[sign])]
+ 
+ 
+ def _in_order(text: str, counts: Counter) -> List[str]:

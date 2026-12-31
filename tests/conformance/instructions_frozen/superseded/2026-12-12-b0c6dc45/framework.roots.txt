@@ -1,0 +1,9 @@
+Headrace checks the project in the client's workspace root (enforcement_status names the directory in use); the rules below were read in <project directory>, the directory the server was started in.
+The rules are those in .headrace/rules.yaml.
+Rules files are written by hand (headrace rules check validates them).
+Layers: Hashing (src/Illuminate/Hashing/**) has no forbidden dependencies; JsonSchema (src/Illuminate/JsonSchema/**) has no forbidden dependencies; Auth (src/Illuminate/Auth/**) must not depend on Foundation, Routing, Session; and 35 more layers.
+Size limits: 500 lines per file, 50 lines per function, 20 methods per class.
+Size overrides (first match applies): tests/** (severity info); **/*Test.php (severity info).
+A check passes when it has no error-level violation and its risk score is below 60. Risk score: error 30, warning 10, info 5 (a duplicate body at info 0, duplicate names at most 20 together), cap 100; score_points: points per type.
+Dangerous-call patterns (forbidden_patterns.dangerous_calls): off. Unused imports check (unused_imports.enabled): off. New dependency cycles (dependency_cycles.enabled): on, family levels (dependency_cycles.severity).
+Workflow: check code with pre_flight_check before writing it, write the file with safe_write, and call explain_violation to understand a violation. This summary gives the rules as they were read when the session started; enforcement_status says whether the rules file has changed since.

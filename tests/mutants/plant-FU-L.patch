@@ -1,0 +1,17 @@
+Behaviour: pre-commit's closing line names a refused file without (not checked) (FU L)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant of the guards review (class B)
+
+diff --git a/src/headrace/cli_commands.py b/src/headrace/cli_commands.py
+index 75bf478f..615ed660 100644
+--- a/src/headrace/cli_commands.py
++++ b/src/headrace/cli_commands.py
+@@ -326,7 +326,7 @@ def _report_committed(file_path: str, result: CheckResult, checked: Optional[lis
+     for line in judged_lines(file_path, result.__dict__.get("baseline")):  # a moved file (ruling 2)
+         print(visible(f"   ℹ️ {line}"))
+     if not result.go_ahead:
+-        blocked.append(not_checked_marked(file_path, result))  # the closing line names one not checked so (A5)
++        blocked.append(file_path)  # the closing line names one not checked so (A5)
+         if len(shown) < len(result.violations) and not any(v.severity in ("error", "warning") for v in shown):
+             return  # its only error is the rules file's, printed once before the files (a file refused without a
+             # finding, by a rule at threshold 0, keeps its line)

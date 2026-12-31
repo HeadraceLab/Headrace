@@ -1,0 +1,1938 @@
+{
+ "a1-control-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "backend/app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "a2-control-relative": {
+  "imports": {
+   "backend/app/views/page.py": {},
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "a3-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "a4-top-init-only": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "a5-top-init-missing": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "a6-views-init-missing": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/repositories/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "a7-repositories-init-missing": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "backend/app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "a8-from-the-top": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "backend.app.repositories.repo": {
+     "backend.app.repositories.repo.load": null,
+     "backend.app.repositories.repo": "backend/app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "a9-backend-src": {
+  "imports": {
+   "backend/src/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/src/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "c1-flat-none": {
+  "imports": {
+   "app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "app/repositories/repo.py"
+    }
+   },
+   "app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "app/views/page.py",
+    "app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "c2-flat-gap": {
+  "imports": {
+   "app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "app/repositories/repo.py"
+    }
+   },
+   "app/repositories/repo.py": {},
+   "app/__init__.py": {},
+   "app/repositories/__init__.py": {}
+  },
+  "edges": [
+   [
+    "app/views/page.py",
+    "app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "c3-src-none": {
+  "imports": {
+   "src/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "src/app/repositories/repo.py"
+    }
+   },
+   "src/app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "src/app/views/page.py",
+    "src/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "c4-src-gap": {
+  "imports": {
+   "src/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "src/app/repositories/repo.py"
+    }
+   },
+   "src/app/repositories/repo.py": {},
+   "src/app/__init__.py": {}
+  },
+  "edges": [
+   [
+    "src/app/views/page.py",
+    "src/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d1-import-module": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d2-from-package": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories": {
+     "app.repositories.repo": null,
+     "app.repositories": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d2c-from-package-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories": {
+     "app.repositories.repo": "backend/app/repositories/repo.py",
+     "app.repositories": "backend/app/repositories/__init__.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d3-not-written": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.new": {
+     "app.repositories.new.load": null,
+     "app.repositories.new": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d3c-not-written-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.new": {
+     "app.repositories.new.load": null,
+     "app.repositories.new": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d3f-not-written-flat": {
+  "imports": {
+   "app/views/page.py": {
+    "app.repositories.new": {
+     "app.repositories.new.load": null,
+     "app.repositories.new": null
+    }
+   },
+   "app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d4-twin-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d4c-twin-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {},
+   "app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d5-decoy-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {},
+   "backend/app/views/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d5n-decoy-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "backend/app/views/app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/views/app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/app/views/app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d6-siblings-none": {
+  "imports": {
+   "backend/views/page.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": null
+    }
+   },
+   "backend/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d6c-siblings-inits": {
+  "imports": {
+   "backend/views/page.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": "backend/repositories/repo.py"
+    }
+   },
+   "backend/repositories/repo.py": {},
+   "backend/views/__init__.py": {},
+   "backend/repositories/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/views/page.py",
+    "backend/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d6v-siblings-views-init": {
+  "imports": {
+   "backend/views/page.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": "backend/repositories/repo.py"
+    }
+   },
+   "backend/repositories/repo.py": {},
+   "backend/views/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/views/page.py",
+    "backend/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d6r-siblings-repositories-init": {
+  "imports": {
+   "backend/views/page.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": null
+    }
+   },
+   "backend/repositories/repo.py": {},
+   "backend/repositories/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d7-other-package-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "backend/core/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d7g-other-package-gap": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "backend/core/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/core/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d7c-other-package-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": "backend/core/repo.py"
+    }
+   },
+   "backend/core/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/core/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "backend/core/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d8-other-package-told-by-another-import": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "backend/core/repo.py": {},
+   "backend/app/main.py": {
+    "app.views.page": {
+     "app.views.page.page": null,
+     "app.views.page": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d9-siblings-told-by-another-import": {
+  "imports": {
+   "backend/views/page.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": null
+    }
+   },
+   "backend/repositories/repo.py": {},
+   "backend/repositories/all.py": {
+    "repositories.repo": {
+     "repositories.repo.load": null,
+     "repositories.repo": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "d10-twin-top-is-the-forbidden-one-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": "app/repositories/repo.py"
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "app/repositories/repo.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "d11-twin-top-is-the-forbidden-one-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {},
+   "app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "e1-installed-name-flat-none": {
+  "imports": {
+   "app/views/page.py": {
+    "redis": {
+     "redis": null
+    }
+   },
+   "app/redis/client.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e2-installed-name-flat-none-from": {
+  "imports": {
+   "app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e3-installed-name-flat-inits": {
+  "imports": {
+   "app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {},
+   "app/__init__.py": {},
+   "app/views/__init__.py": {},
+   "app/redis/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e4-installed-name-nested-none": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "backend/app/redis/client.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e5-installed-name-nested-inits": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "backend/app/redis/client.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/redis/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e6-installed-name-flat-told": {
+  "imports": {
+   "app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {},
+   "app/main.py": {
+    "app.views.page": {
+     "app.views.page.X": null,
+     "app.views.page": "app/views/page.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "app/main.py",
+    "app/views/page.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e7-installed-name-nested-told": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "backend/app/redis/client.py": {},
+   "backend/app/main.py": {
+    "app.views.page": {
+     "app.views.page.X": null,
+     "app.views.page": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e8-installed-name-told-by-relative": {
+  "imports": {
+   "app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {},
+   "app/views/other.py": {}
+  },
+  "edges": [
+   [
+    "app/views/other.py",
+    "app/redis/client.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "e9-in-the-directory-itself": {
+  "imports": {
+   "backend/app/views/page.py": {},
+   "backend/app/redis/client.py": {},
+   "backend/app/redis/cache.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e10-inside-a-namesake-flat-none": {
+  "imports": {
+   "app/redis/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "e11-inside-a-namesake-flat-app-init": {
+  "imports": {
+   "app/redis/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/redis/client.py": {},
+   "app/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "f1-forbidden-package-none": {
+  "imports": {
+   "backend/requests/views/page.py": {
+    "requests.sessions": {
+     "requests.sessions": null
+    }
+   },
+   "backend/requests/sessions.py": {}
+  },
+  "edges": [],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "f2-forbidden-package-inits": {
+  "imports": {
+   "backend/requests/views/page.py": {
+    "requests.sessions": {
+     "requests.sessions": "backend/requests/sessions.py"
+    }
+   },
+   "backend/requests/sessions.py": {},
+   "backend/requests/__init__.py": {},
+   "backend/requests/views/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/requests/views/page.py",
+    "backend/requests/sessions.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "g1-mirror-none": {
+  "imports": {
+   "app/repositories/repo.py": {},
+   "app/repositories/__init__.py": {},
+   "app/__init__.py": {},
+   "tests/app/views/test_page.py": {
+    "app.repositories": {
+     "app.repositories.load": null,
+     "app.repositories": "app/repositories/__init__.py"
+    }
+   },
+   "tests/app/repositories/test_repo.py": {}
+  },
+  "edges": [
+   [
+    "app/repositories/__init__.py",
+    "app/repositories/repo.py"
+   ],
+   [
+    "tests/app/views/test_page.py",
+    "app/repositories/__init__.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "g2-mirror-inits": {
+  "imports": {
+   "app/repositories/repo.py": {},
+   "app/repositories/__init__.py": {},
+   "app/__init__.py": {},
+   "tests/app/views/test_page.py": {
+    "app.repositories": {
+     "app.repositories.load": null,
+     "app.repositories": null
+    }
+   },
+   "tests/app/repositories/test_repo.py": {},
+   "tests/app/__init__.py": {},
+   "tests/app/views/__init__.py": {},
+   "tests/app/repositories/__init__.py": {}
+  },
+  "edges": [
+   [
+    "app/repositories/__init__.py",
+    "app/repositories/repo.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "h1-other-root-none": {
+  "imports": {
+   "services/web/src/web/views/page.py": {
+    "core.repositories.repo": {
+     "core.repositories.repo.load": null,
+     "core.repositories.repo": null
+    }
+   },
+   "services/core/src/core/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "h2-other-root-inits": {
+  "imports": {
+   "services/web/src/web/views/page.py": {
+    "core.repositories.repo": {
+     "core.repositories.repo.load": null,
+     "core.repositories.repo": null
+    }
+   },
+   "services/core/src/core/repositories/repo.py": {},
+   "services/web/src/web/__init__.py": {},
+   "services/web/src/web/views/__init__.py": {},
+   "services/core/src/core/__init__.py": {},
+   "services/core/src/core/repositories/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "k1-cycle-nested-inits": {
+  "imports": {
+   "backend/app/one/a.py": {
+    "app.two.b": {
+     "app.two.b.g": null,
+     "app.two.b": "backend/app/two/b.py"
+    }
+   },
+   "backend/app/two/b.py": {
+    "app.one.a": {
+     "app.one.a.f": null,
+     "app.one.a": "backend/app/one/a.py"
+    }
+   },
+   "backend/app/__init__.py": {},
+   "backend/app/one/__init__.py": {},
+   "backend/app/two/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/one/a.py",
+    "backend/app/two/b.py"
+   ],
+   [
+    "backend/app/two/b.py",
+    "backend/app/one/a.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "k2-cycle-nested-none": {
+  "imports": {
+   "backend/app/one/a.py": {
+    "app.two.b": {
+     "app.two.b.g": null,
+     "app.two.b": null
+    }
+   },
+   "backend/app/two/b.py": {
+    "app.one.a": {
+     "app.one.a.f": null,
+     "app.one.a": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "k3-cycle-flat-none": {
+  "imports": {
+   "app/one/a.py": {
+    "app.two.b": {
+     "app.two.b.g": null,
+     "app.two.b": "app/two/b.py"
+    }
+   },
+   "app/two/b.py": {
+    "app.one.a": {
+     "app.one.a.f": null,
+     "app.one.a": "app/one/a.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "app/one/a.py",
+    "app/two/b.py"
+   ],
+   [
+    "app/two/b.py",
+    "app/one/a.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "x1-backend-init-all": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/__init__.py": {},
+   "backend/app/views/__init__.py": {},
+   "backend/app/repositories/__init__.py": {},
+   "backend/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x1b-backend-init-only": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x2-cycle-siblings-none": {
+  "imports": {
+   "backend/one/a.py": {
+    "two.b": {
+     "two.b.g": null,
+     "two.b": null
+    }
+   },
+   "backend/two/b.py": {
+    "one.a": {
+     "one.a.f": null,
+     "one.a": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x2c-cycle-siblings-inits": {
+  "imports": {
+   "backend/one/a.py": {
+    "two.b": {
+     "two.b.g": null,
+     "two.b": "backend/two/b.py"
+    }
+   },
+   "backend/two/b.py": {
+    "one.a": {
+     "one.a.f": null,
+     "one.a": "backend/one/a.py"
+    }
+   },
+   "backend/one/__init__.py": {},
+   "backend/two/__init__.py": {}
+  },
+  "edges": [
+   [
+    "backend/one/a.py",
+    "backend/two/b.py"
+   ],
+   [
+    "backend/two/b.py",
+    "backend/one/a.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "x3-namespace-over-two-roots": {
+  "imports": {
+   "services/a/acme/web/page.py": {
+    "acme.store.repo": {
+     "acme.store.repo.load": null,
+     "acme.store.repo": null
+    }
+   },
+   "services/b/acme/store/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x3b-the-same-inits-below-acme": {
+  "imports": {
+   "services/a/acme/web/page.py": {
+    "acme.store.repo": {
+     "acme.store.repo.load": null,
+     "acme.store.repo": null
+    }
+   },
+   "services/b/acme/store/repo.py": {},
+   "services/a/acme/web/__init__.py": {},
+   "services/b/acme/store/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x4-twin-not-written": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.new": {
+     "app.repositories.new.load": null,
+     "app.repositories.new": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "app/repositories/old.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x4c-twin-written": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.new": {
+     "app.repositories.new.load": null,
+     "app.repositories.new": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "app/repositories/old.py": {},
+   "backend/app/repositories/new.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x6-namesake-import-redis": {
+  "imports": {
+   "app/redis/views/page.py": {
+    "redis": {
+     "redis": null
+    }
+   },
+   "app/redis/cache.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x6b-namesake-from-redis-asyncio": {
+  "imports": {
+   "app/redis/views/page.py": {
+    "redis.asyncio": {
+     "redis.asyncio.Redis": null,
+     "redis.asyncio": null
+    }
+   },
+   "app/redis/cache.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x7-cycle-twin": {
+  "imports": {
+   "backend/app/one/a.py": {
+    "app.two.b": {
+     "app.two.b.g": null,
+     "app.two.b": "app/two/b.py"
+    }
+   },
+   "backend/app/two/b.py": {
+    "app.one.a": {
+     "app.one.a.f": null,
+     "app.one.a": "app/one/a.py"
+    }
+   },
+   "app/one/a.py": {},
+   "app/two/b.py": {}
+  },
+  "edges": [
+   [
+    "backend/app/one/a.py",
+    "app/two/b.py"
+   ],
+   [
+    "backend/app/two/b.py",
+    "app/one/a.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x9-wrappers-of-redis": {
+  "imports": {
+   "app/redis/client.py": {
+    "redis.exceptions": {
+     "redis.exceptions.ConnectionError": null,
+     "redis.exceptions": null
+    }
+   },
+   "app/redis/exceptions.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x9i-the-same-app-init": {
+  "imports": {
+   "app/redis/client.py": {
+    "redis.exceptions": {
+     "redis.exceptions.ConnectionError": null,
+     "redis.exceptions": null
+    }
+   },
+   "app/redis/exceptions.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": null
+    }
+   },
+   "app/__init__.py": {},
+   "app/redis/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "x11-namesake-beside-inits": {
+  "imports": {
+   "app/handlers/page.py": {
+    "internal.repo": {
+     "internal.repo.load": null,
+     "internal.repo": null
+    }
+   },
+   "app/handlers/internal/repo.py": {},
+   "internal/repo.py": {},
+   "app/__init__.py": {},
+   "app/handlers/__init__.py": {},
+   "app/handlers/internal/__init__.py": {},
+   "internal/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y1-wrapper-package-inits": {
+  "imports": {
+   "app/redis/__init__.py": {},
+   "app/redis/client.py": {
+    "redis": {
+     "redis": null
+    }
+   },
+   "app/__init__.py": {}
+  },
+  "edges": [
+   [
+    "app/redis/__init__.py",
+    "app/redis/client.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y1b-wrapper-package-app-none": {
+  "imports": {
+   "app/redis/__init__.py": {},
+   "app/redis/client.py": {
+    "redis": {
+     "redis": "app/redis/__init__.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "app/redis/__init__.py",
+    "app/redis/client.py"
+   ],
+   [
+    "app/redis/client.py",
+    "app/redis/__init__.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "y2-two-services-same-name": {
+  "imports": {
+   "services/a/app/views/page.py": {
+    "app.config": {
+     "app.config.load": null,
+     "app.config": null
+    }
+   },
+   "services/b/app/config.py": {},
+   "services/a/app/config.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y3-two-services-not-written": {
+  "imports": {
+   "services/a/app/views/page.py": {
+    "app.config": {
+     "app.config.load": null,
+     "app.config": null
+    }
+   },
+   "services/b/app/config.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y3c-the-same-inits": {
+  "imports": {
+   "services/a/app/views/page.py": {
+    "app.config": {
+     "app.config.load": null,
+     "app.config": null
+    }
+   },
+   "services/b/app/config.py": {},
+   "services/a/app/__init__.py": {},
+   "services/a/app/views/__init__.py": {},
+   "services/b/app/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y5-celery-inits": {
+  "imports": {
+   "proj/__init__.py": {},
+   "proj/tasks.py": {
+    "celery": {
+     "celery.shared_task": null,
+     "celery": "proj/celery.py"
+    }
+   },
+   "proj/celery.py": {
+    "celery": {
+     "celery.Celery": null,
+     "celery": "proj/celery.py"
+    },
+    "proj.tasks": {
+     "proj.tasks.add": null,
+     "proj.tasks": "proj/tasks.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "proj/celery.py",
+    "proj/tasks.py"
+   ],
+   [
+    "proj/tasks.py",
+    "proj/celery.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "y6-cycle-backend-init": {
+  "imports": {
+   "backend/app/one/a.py": {
+    "app.two.b": {
+     "app.two.b.g": null,
+     "app.two.b": null
+    }
+   },
+   "backend/app/two/b.py": {
+    "app.one.a": {
+     "app.one.a.f": null,
+     "app.one.a": null
+    }
+   },
+   "backend/app/__init__.py": {},
+   "backend/app/one/__init__.py": {},
+   "backend/app/two/__init__.py": {},
+   "backend/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "y7-top-namesake-none": {
+  "imports": {
+   "app/views/page.py": {
+    "redis.client": {
+     "redis.client.Redis": null,
+     "redis.client": "redis/client.py"
+    }
+   },
+   "redis/client.py": {}
+  },
+  "edges": [
+   [
+    "app/views/page.py",
+    "redis/client.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "z1-wrapper-module": {
+  "imports": {
+   "app/views/page.py": {
+    "redis": {
+     "redis.Redis": null,
+     "redis": null
+    }
+   },
+   "app/clients/redis.py": {
+    "os": {
+     "os": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z1c-wrapper-module-cycle": {
+  "imports": {
+   "app/core/settings.py": {
+    "redis": {
+     "redis.Redis": null,
+     "redis": null
+    }
+   },
+   "app/clients/redis.py": {
+    "app.core.settings": {
+     "app.core.settings.KIND": null,
+     "app.core.settings": "app/core/settings.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "app/clients/redis.py",
+    "app/core/settings.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z2-masked-by-a-top-package": {
+  "imports": {
+   "services/web/src/web/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "services/core/src/core/repo.py": {},
+   "core/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z2b-masked-by-a-top-file": {
+  "imports": {
+   "services/web/src/web/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": "core/repo.py"
+    }
+   },
+   "services/core/src/core/repo.py": {},
+   "core/repo.py": {}
+  },
+  "edges": [
+   [
+    "services/web/src/web/page.py",
+    "core/repo.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z3-stdlib-name": {
+  "imports": {
+   "backend/views/page.py": {
+    "platform.repo": {
+     "platform.repo.load": null,
+     "platform.repo": null
+    }
+   },
+   "backend/platform/repo.py": {},
+   "backend/views/__init__.py": {},
+   "backend/platform/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z4-tests-beside": {
+  "imports": {
+   "backend/tests/app/test_page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z5-masked-package": {
+  "imports": {
+   "apps/web/src/web/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "libs/shared/src/core/repo.py": {},
+   "core/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z5b-masked-file": {
+  "imports": {
+   "apps/web/src/web/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": "core/repo.py"
+    }
+   },
+   "libs/shared/src/core/repo.py": {},
+   "core/repo.py": {}
+  },
+  "edges": [
+   [
+    "apps/web/src/web/page.py",
+    "core/repo.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z5c-control": {
+  "imports": {
+   "apps/web/src/web/page.py": {
+    "core.repo": {
+     "core.repo.load": null,
+     "core.repo": null
+    }
+   },
+   "libs/shared/src/core/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "z6-other-tree-not-written": {
+  "imports": {
+   "apps/web/src/web/page.py": {
+    "core.new": {
+     "core.new.load": null,
+     "core.new": null
+    }
+   },
+   "libs/shared/src/core/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "m1-written-elsewhere": {
+  "imports": {
+   "backend/app/repositories/other.py": {},
+   "lib/app/repositories/repo.py": {},
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "m1i-written-elsewhere-import": {
+  "imports": {
+   "backend/app/repositories/other.py": {},
+   "lib/app/repositories/repo.py": {},
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo": null
+    }
+   }
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "m2-package-at-the-top": {
+  "imports": {
+   "app/__init__.py": {},
+   "backend/app/config.py": {},
+   "backend/app/views/page.py": {
+    "app": {
+     "app.config": null,
+     "app": "app/__init__.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "backend/app/views/page.py",
+    "app/__init__.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "m3-package-at-the-top-cycle": {
+  "imports": {
+   "app/__init__.py": {
+    "backend.app.views.page": {
+     "backend.app.views.page.page": null,
+     "backend.app.views.page": "backend/app/views/page.py"
+    }
+   },
+   "backend/app/config.py": {},
+   "backend/app/views/page.py": {
+    "app": {
+     "app.config": null,
+     "app": "app/__init__.py"
+    }
+   }
+  },
+  "edges": [
+   [
+    "app/__init__.py",
+    "backend/app/views/page.py"
+   ],
+   [
+    "backend/app/views/page.py",
+    "app/__init__.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "m4-top-init-two-files": {
+  "imports": {
+   "__init__.py": {},
+   "one/a.py": {
+    "two.b": {
+     "two.b.g": null,
+     "two.b": null
+    }
+   },
+   "two/b.py": {
+    "one.a": {
+     "one.a.f": null,
+     "one.a": "one/a.py"
+    }
+   },
+   "src/two/b.py": {}
+  },
+  "edges": [
+   [
+    "two/b.py",
+    "one/a.py"
+   ]
+  ],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "m5-names-a-directory": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app": {
+     "app.repositories": null,
+     "app": null
+    }
+   },
+   "backend/app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ },
+ "m5f-names-a-directory-flat": {
+  "imports": {
+   "app/views/page.py": {
+    "app": {
+     "app.repositories": null,
+     "app": null
+    }
+   },
+   "app/repositories/repo.py": {}
+  },
+  "edges": [],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "m6-scripts-by-bare-names": {
+  "imports": {
+   "tools/__init__.py": {},
+   "tools/run.py": {
+    "helper": {
+     "helper.h": null,
+     "helper": "tools/helper.py"
+    }
+   },
+   "tools/helper.py": {
+    "run": {
+     "run.r": null,
+     "run": "tools/run.py"
+    }
+   },
+   "backend/app/x.py": {}
+  },
+  "edges": [
+   [
+    "tools/helper.py",
+    "tools/run.py"
+   ],
+   [
+    "tools/run.py",
+    "tools/helper.py"
+   ]
+  ],
+  "exit": [
+   1,
+   1
+  ]
+ },
+ "m8-nearer-package-lacks-it": {
+  "imports": {
+   "backend/app/views/page.py": {
+    "app.repositories.repo": {
+     "app.repositories.repo.load": null,
+     "app.repositories.repo": null
+    }
+   },
+   "backend/app/repositories/repo.py": {},
+   "backend/app/views/app/__init__.py": {}
+  },
+  "edges": [],
+  "exit": [
+   0,
+   0
+  ]
+ }
+}

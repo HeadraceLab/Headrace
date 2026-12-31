@@ -1,0 +1,17 @@
+Behaviour: a rules file that cannot be loaded gives no finding, so files pass on the built-in defaults (assertion 4)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/core_rules_file.py b/src/headrace/core_rules_file.py
+index 011ffbfa..532046f2 100644
+--- a/src/headrace/core_rules_file.py
++++ b/src/headrace/core_rules_file.py
+@@ -32,7 +32,7 @@ class Unloaded(NamedTuple):
+ def unloaded_of(manager) -> Optional[Unloaded]:
+     """The rules file a ConfigManager could not load, None when it loaded one or there is none"""
+     manager.config  # reading the rules sets unreadable_from
+-    path = getattr(manager, "unreadable_from", None)
++    path = None
+     if path is None:
+         return None
+     inside = manager.path_in_project(path)

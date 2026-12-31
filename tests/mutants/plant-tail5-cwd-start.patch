@@ -1,0 +1,12 @@
+Behaviour: the MCP server's start lets the error of a removed current directory out as a traceback (tail-5, H1; the row cwd-removed)
+Tests: tests/test_state_grid_rows.py
+Row: row cwd-removed, class H
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: src/headrace/unsearchable.py:71); current_directory now asks _where(); the plant lets the system error out before the refusal
+
+diff --git a/src/headrace/unsearchable.py b/src/headrace/unsearchable.py
+--- a/src/headrace/unsearchable.py
++++ b/src/headrace/unsearchable.py
+@@ -416,2 +416,3 @@ def current_directory(refusal) -> str:
+     if found is None:
++        os.getcwd()  # the error of the removed directory let out
+         raise refusal(f"{gone}: start the server in the project, or set HEADRACE_PROJECT")

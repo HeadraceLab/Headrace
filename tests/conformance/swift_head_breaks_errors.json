@@ -1,0 +1,5 @@
+{
+ "why": "written by tests/conformance/swift_head_breaks.py: the breaks tree-sitter reads with an error, left out of tests/test_swift_head_breaks.py",
+ "breaks": 634,
+ "read with an error": []
+}

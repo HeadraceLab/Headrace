@@ -1,0 +1,830 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Headrace rules of the family r (.headrace/rules.r.yaml)",
+  "description": "Generated from the table of keys of Headrace (headrace rules schema); CONFIG.md describes every key.",
+  "type": [
+    "object",
+    "null"
+  ],
+  "properties": {
+    "naming": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "files": {
+          "anyOf": [
+            {
+              "enum": [
+                "snake_case",
+                "PascalCase",
+                "camelCase",
+                "UPPER_SNAKE_CASE",
+                "kebab-case",
+                "MixedCaps",
+                "kPascalCase",
+                "dot.case"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "(?:^|\\|)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:snake_case|PascalCase|camelCase|UPPER_SNAKE_CASE|kebab-case|MixedCaps|kPascalCase|dot\\.case)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:\\||(?![^\\n]|\\n))"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: per language."
+        },
+        "classes": {
+          "anyOf": [
+            {
+              "enum": [
+                "snake_case",
+                "PascalCase",
+                "camelCase",
+                "UPPER_SNAKE_CASE",
+                "kebab-case",
+                "MixedCaps",
+                "kPascalCase",
+                "dot.case"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "(?:^|\\|)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:snake_case|PascalCase|camelCase|UPPER_SNAKE_CASE|kebab-case|MixedCaps|kPascalCase|dot\\.case)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:\\||(?![^\\n]|\\n))"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: per language."
+        },
+        "functions": {
+          "anyOf": [
+            {
+              "enum": [
+                "snake_case",
+                "PascalCase",
+                "camelCase",
+                "UPPER_SNAKE_CASE",
+                "kebab-case",
+                "MixedCaps",
+                "kPascalCase",
+                "dot.case"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "(?:^|\\|)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:snake_case|PascalCase|camelCase|UPPER_SNAKE_CASE|kebab-case|MixedCaps|kPascalCase|dot\\.case)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:\\||(?![^\\n]|\\n))"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: per language."
+        },
+        "constants": {
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: per language. No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "macros": {
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"UPPER_SNAKE_CASE\"; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "namespaces": {
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"snake_case\"; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "enum_cases": {
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"PascalCase\"; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "variables": {
+          "anyOf": [
+            {
+              "enum": [
+                "snake_case",
+                "PascalCase",
+                "camelCase",
+                "UPPER_SNAKE_CASE",
+                "kebab-case",
+                "MixedCaps",
+                "kPascalCase",
+                "dot.case"
+              ]
+            },
+            {
+              "type": "string",
+              "pattern": "(?:^|\\|)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:snake_case|PascalCase|camelCase|UPPER_SNAKE_CASE|kebab-case|MixedCaps|kPascalCase|dot\\.case)[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*(?:\\||(?![^\\n]|\\n))"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"snake_case\"; headrace rules check --families shows it)."
+        },
+        "ignore": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "append": {
+                  "anyOf": [
+                    {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  ],
+                  "description": "The entries added to what the level below gives, which keeps its own entries (the form {append: [...]}); CONFIG.md, section \"3. Naming (`naming`)\". Default: not set."
+                }
+              },
+              "required": [
+                "append"
+              ],
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: not set."
+        },
+        "override_bases": {
+          "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: not set. No effect for the files of the family r: rules check warns and reads nothing in it."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"3. Naming (`naming`)\". Default: the defaults of its keys."
+    },
+    "size": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "max_file_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default 650; headrace rules check --families shows it)."
+        },
+        "max_function_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default 70; headrace rules check --families shows it)."
+        },
+        "max_class_methods": {
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default 20; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "max_nesting": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: not set."
+        },
+        "warn_file_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: not set."
+        },
+        "warn_function_lines": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: not set."
+        },
+        "range_percent": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 50,
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default 10; headrace rules check --families shows it)."
+        },
+        "severity": {
+          "anyOf": [
+            {
+              "enum": [
+                "error",
+                "warning",
+                "info"
+              ]
+            },
+            {
+              "type": "object",
+              "propertyNames": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "file",
+                      "function",
+                      "class",
+                      "nesting"
+                    ]
+                  },
+                  {
+                    "pattern": "^(?:x-|\\.)"
+                  }
+                ]
+              },
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": {
+                "enum": [
+                  "error",
+                  "warning",
+                  "info"
+                ]
+              }
+            }
+          ],
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"warning\"; headrace rules check --families shows it)."
+        },
+        "container_severity": {
+          "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"info\"; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"4. Size limits (`size`)\". Default: the defaults of its keys."
+    },
+    "duplication": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it)."
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "description": "CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"warning\"; headrace rules check --families shows it)."
+        },
+        "skip_common_names": {
+          "description": "CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it). No effect for the files of the family r: rules check warns and reads nothing in it."
+        },
+        "ignore": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "append": {
+                  "anyOf": [
+                    {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        },
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  ],
+                  "description": "The entries added to what the level below gives, which keeps its own entries (the form {append: [...]}); CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: not set."
+                }
+              },
+              "required": [
+                "append"
+              ],
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: not set."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"5. Duplicate detection (`duplication`)\". Default: the defaults of its keys."
+    },
+    "test_presence": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: per language."
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"info\"; headrace rules check --families shows it)."
+        },
+        "patterns": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^(?=[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])(?:(?=[^/]*/)(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext|dir)\\})*|(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext)\\})*)(?![^\\n]|\\n)"
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "append": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "string",
+                        "pattern": "^(?=[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])(?:(?=[^/]*/)(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext|dir)\\})*|(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext)\\})*)(?![^\\n]|\\n)"
+                      }
+                    },
+                    {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  ],
+                  "description": "The entries added to what the level below gives, which keeps its own entries (the form {append: [...]}); CONFIG.md, section \"Project test conventions (`patterns`)\". Default: per language."
+                }
+              },
+              "required": [
+                "append"
+              ],
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"Project test conventions (`patterns`)\". Default: per language."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: the defaults of its keys."
+    },
+    "unused_imports": {
+      "description": "CONFIG.md, section \"12. Unused imports (`unused_imports`)\". Default: the defaults of its keys. No effect for the files of the family r: rules check warns and reads nothing in it."
+    },
+    "dependency_cycles": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"16. Dependency cycles (`dependency_cycles`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it)."
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "description": "CONFIG.md, section \"16. Dependency cycles (`dependency_cycles`)\". Default: per language."
+        },
+        "commits": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"16. Dependency cycles (`dependency_cycles`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it)."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"16. Dependency cycles (`dependency_cycles`)\". Default: the defaults of its keys."
+    },
+    "forbidden_patterns": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "dangerous_calls": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"11. Forbidden patterns (`forbidden_patterns`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default false; headrace rules check --families shows it)."
+        },
+        "ignore_names": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]"
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "append": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]"
+                      }
+                    },
+                    {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  ],
+                  "description": "The entries added to what the level below gives, which keeps its own entries (the form {append: [...]}); CONFIG.md, section \"11. Forbidden patterns (`forbidden_patterns`)\". Default: not set."
+                }
+              },
+              "required": [
+                "append"
+              ],
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"11. Forbidden patterns (`forbidden_patterns`)\". Default: not set."
+        },
+        "custom": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: required."
+                  },
+                  "regex": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 1000,
+                    "format": "regex",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: required."
+                  },
+                  "languages": {
+                    "anyOf": [
+                      {
+                        "enum": [
+                          "python",
+                          "javascript",
+                          "typescript",
+                          "go",
+                          "java",
+                          "kotlin",
+                          "rust",
+                          "php",
+                          "csharp",
+                          "swift",
+                          "cpp",
+                          "r"
+                        ]
+                      },
+                      {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "enum": [
+                            "python",
+                            "javascript",
+                            "typescript",
+                            "go",
+                            "java",
+                            "kotlin",
+                            "rust",
+                            "php",
+                            "csharp",
+                            "swift",
+                            "cpp",
+                            "r"
+                          ]
+                        }
+                      }
+                    ],
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: not set."
+                  },
+                  "message": {
+                    "type": "string",
+                    "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: not set."
+                  },
+                  "severity": {
+                    "enum": [
+                      "error",
+                      "warning",
+                      "info"
+                    ],
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: inherited."
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it)."
+                  }
+                },
+                "patternProperties": {
+                  "^(?:x-|\\.)": {}
+                },
+                "additionalProperties": false,
+                "required": [
+                  "id",
+                  "regex"
+                ]
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: required."
+                  },
+                  "enabled": {
+                    "type": "boolean",
+                    "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default true; headrace rules check --families shows it)."
+                  }
+                },
+                "required": [
+                  "id",
+                  "enabled"
+                ],
+                "patternProperties": {
+                  "^(?:x-|\\.)": {}
+                },
+                "additionalProperties": false
+              }
+            ]
+          },
+          "description": "CONFIG.md, section \"Custom patterns (`custom`)\". Default: not set."
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "description": "CONFIG.md, section \"11. Forbidden patterns (`forbidden_patterns`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"warning\"; headrace rules check --families shows it)."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"11. Forbidden patterns (`forbidden_patterns`)\". Default: the defaults of its keys."
+    },
+    "r": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "top_level": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default []; headrace rules check --families shows it). The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+        },
+        "targets_file": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default false; headrace rules check --families shows it)."
+        },
+        "implicit_globals": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default {\"enabled\": false, \"severity\": \"warning\", \"nse_functions\": []}; headrace rules check --families shows it). The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+        },
+        "side_effects": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default []; headrace rules check --families shows it). The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+        },
+        "file_targets": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default false; headrace rules check --families shows it)."
+        },
+        "closure_writes": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default false; headrace rules check --families shows it)."
+        },
+        "read_only": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default []; headrace rules check --families shows it)."
+        },
+        "artifacts": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default null; headrace rules check --families shows it). The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+        },
+        "numbered_files": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default []; headrace rules check --families shows it)."
+        },
+        "entry_points": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default []; headrace rules check --families shows it)."
+        },
+        "require": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default {\"renv_lock\": false, \"gitignored\": []}; headrace rules check --families shows it). The keys inside it have no rows in the table of keys: the loader checks them, and rules check reports a wrong one as an error."
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"14. R structure (`r`)\". Default: not set."
+    },
+    "test_coverage": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "enabled": {
+          "type": "boolean",
+          "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: per language. Deprecated: read until the next tag; replaced by test_presence.enabled.",
+          "deprecated": true
+        },
+        "severity": {
+          "enum": [
+            "error",
+            "warning",
+            "info"
+          ],
+          "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: the value of the level below this family's rules (the shared rules where they set it and it reaches the family, else the built-in default \"info\"; headrace rules check --families shows it). Deprecated: read until the next tag; replaced by test_presence.severity.",
+          "deprecated": true
+        },
+        "patterns": {
+          "anyOf": [
+            {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^(?=[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])(?:(?=[^/]*/)(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext|dir)\\})*|(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext)\\})*)(?![^\\n]|\\n)"
+              }
+            },
+            {
+              "type": "object",
+              "properties": {
+                "append": {
+                  "anyOf": [
+                    {
+                      "type": "array",
+                      "minItems": 1,
+                      "items": {
+                        "type": "string",
+                        "pattern": "^(?=[\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000]*[^\\t-\\r\\x1c-\\x20\\x85\\xa0\\u1680\\u2000-\\u200a\\u2028\\u2029\\u202f\\u205f\\u3000])(?:(?=[^/]*/)(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext|dir)\\})*|(?:[^{}]|\\{\\{|\\}\\}|\\{(?:stem|name|ext)\\})*)(?![^\\n]|\\n)"
+                      }
+                    },
+                    {
+                      "type": "array",
+                      "maxItems": 0
+                    }
+                  ],
+                  "description": "The entries added to what the level below gives, which keeps its own entries (the form {append: [...]}); CONFIG.md, section \"Project test conventions (`patterns`)\". Default: per language."
+                }
+              },
+              "required": [
+                "append"
+              ],
+              "patternProperties": {
+                "^(?:x-|\\.)": {}
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "CONFIG.md, section \"Project test conventions (`patterns`)\". Default: per language. Deprecated: read until the next tag; replaced by test_presence.patterns.",
+          "deprecated": true
+        }
+      },
+      "patternProperties": {
+        "^(?:x-|\\.)": {}
+      },
+      "additionalProperties": false,
+      "description": "CONFIG.md, section \"6. Test-file check (`test_presence`)\". Default: the defaults of its keys. Deprecated: read until the next tag; replaced by test_presence.",
+      "deprecated": true
+    }
+  },
+  "patternProperties": {
+    "^(?:x-|\\.)": {}
+  },
+  "additionalProperties": false
+}

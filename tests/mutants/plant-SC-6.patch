@@ -1,0 +1,17 @@
+Behaviour: the message of a blocked safe_write is cut at its first '; ' (SC 6)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant of the guards review (class B)
+Rebuilt: 2026-12-25 on fff8662b (the function takes the other name's list); the same mutation
+
+diff --git a/src/headrace/enforcement.py b/src/headrace/enforcement.py
+--- a/src/headrace/enforcement.py
++++ b/src/headrace/enforcement.py
+@@ -147,7 +147,7 @@ def _outcome(result, layout: str, passed: bool, message: str, action_taken: str
+ def _blocked(pre_result: EnforcementResult, other: Optional[Dict[str, Listed]] = None) -> Dict:
+     """Result of a write the pre-write check blocked (part of EnforcementLayer.safe_write); other: _other_name's"""
+     return answer("api.safe_write:blocked", pre_result,
+-                  own={"success": False, "message": pre_result.message, "action": "blocked"},
++                  own={"success": False, "message": pre_result.message.split("; ")[0], "action": "blocked"},
+                   context={"check": pre_result, **(other or {})})
+ 
+ 

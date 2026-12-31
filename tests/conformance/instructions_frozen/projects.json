@@ -1,0 +1,27 @@
+{
+ "Exposed": {
+  "copy_of": "https://github.com/JetBrains/Exposed",
+  "commit": "82de21cc42b15413fa98111ebf25c63592b0951a",
+  "empty_files": [
+   "build.gradle.kts"
+  ]
+ },
+ "framework": {
+  "copy_of": "https://github.com/laravel/framework",
+  "commit": "8ea2470af6e534035e587f71f5f57817f0be4a70",
+  "empty_files": [
+   "composer.json",
+   "config/app.php",
+   "src/Illuminate/Foundation/resources/exceptions/renderer/dist/scripts.js"
+  ]
+ },
+ "MediatR": {
+  "copy_of": "https://github.com/jbogard/MediatR",
+  "commit": "1fad4c7a35c8dd4e733a0f8d43e28eddc1aa5f5b",
+  "empty_files": [
+   "docs/source/conf.py",
+   "samples/MediatR.Examples/ConstrainedRequestPostProcessor.cs",
+   "samples/MediatR.Examples/MediatR.Examples.csproj"
+  ]
+ }
+}

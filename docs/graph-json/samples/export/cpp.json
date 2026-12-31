@@ -1,0 +1,129 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "generator": "headrace",
+    "version": "<version>",
+    "format": 1
+  },
+  "nodes": [
+    {
+      "id": "include/app/logger-inl.h",
+      "label": "include/app/logger-inl.h",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "include/app/logger-inl.h",
+      "community": 0,
+      "norm_label": "include/app/logger-inl.h"
+    },
+    {
+      "id": "include/app/logger.h",
+      "label": "include/app/logger.h",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "include/app/logger.h",
+      "community": 0,
+      "norm_label": "include/app/logger.h"
+    },
+    {
+      "id": "include/app/sink.h",
+      "label": "include/app/sink.h",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "include/app/sink.h",
+      "community": 0,
+      "norm_label": "include/app/sink.h"
+    },
+    {
+      "id": "src/main.cpp",
+      "label": "src/main.cpp",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/main.cpp",
+      "community": 0,
+      "norm_label": "src/main.cpp"
+    },
+    {
+      "id": "src/main.cpp::main",
+      "label": "main",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "src/main.cpp",
+      "community": 0,
+      "norm_label": "main"
+    }
+  ],
+  "links": [
+    {
+      "source": "src/main.cpp",
+      "target": "src/main.cpp::main",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "src/main.cpp"
+    },
+    {
+      "source": "include/app/logger-inl.h",
+      "target": "include/app/logger.h",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "include/app/logger-inl.h",
+      "cycles": {
+        "skip": "with_reverse",
+        "rule": "cpp_exclusive_if"
+      }
+    },
+    {
+      "source": "include/app/logger-inl.h",
+      "target": "include/app/sink.h",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "include/app/logger-inl.h"
+    },
+    {
+      "source": "include/app/logger.h",
+      "target": "include/app/logger-inl.h",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "include/app/logger.h",
+      "cycles": {
+        "skip": "with_reverse",
+        "rule": "cpp_exclusive_if"
+      }
+    },
+    {
+      "source": "include/app/sink.h",
+      "target": "include/app/logger.h",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "include/app/sink.h"
+    },
+    {
+      "source": "src/main.cpp",
+      "target": "system:vector",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/main.cpp"
+    },
+    {
+      "source": "src/main.cpp",
+      "target": "include/app/logger.h",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/main.cpp"
+    }
+  ]
+}

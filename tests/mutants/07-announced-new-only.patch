@@ -1,0 +1,12 @@
+Behaviour: an entry new_only covers a changed digest too (guard 2)
+Tests: tests/test_announced_changes.py
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: tests/conformance/announced.py:46); matching takes the reader (the harness list)
+
+diff --git a/tests/conformance/announced.py b/tests/conformance/announced.py
+--- a/tests/conformance/announced.py
++++ b/tests/conformance/announced.py
+@@ -77,3 +77,3 @@ def unannounced(frozen: Dict[str, str], now: Dict[str, str], entries: List[Dict]
+         new = key not in frozen
+-        if not any(new or not entry.get("new_only") for entry in matching(key, entries, reader)):
++        if not matching(key, entries, reader):
+             found.append(key)

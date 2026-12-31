@@ -1,0 +1,18 @@
+Behaviour: with enforcement off the instructions still say that safe_write blocks every write (SC T-3, RU L5)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant (class C), the lead's ruling on the guards review
+Rebuilt: 2026-12-05 on d806832a by tests-small (was: core_second_opinion.py:480; 3bf8a4ca named the gate's words `blocks`); the same mutation
+
+diff --git a/src/headrace/core_second_opinion.py b/src/headrace/core_second_opinion.py
+index fe13e140..490b4c73 100644
+--- a/src/headrace/core_second_opinion.py
++++ b/src/headrace/core_second_opinion.py
+@@ -423,7 +423,7 @@ def instruction_sentence(guard, gate_off: bool = False) -> str:
+     if opinion is None:
+         return ""
+     fixed = opinion._without_asking()
+-    blocks = GATE_OFF if gate_off else REQUIRED_BLOCKS if fixed is not None else REQUIRED_ASKED
++    blocks = REQUIRED_BLOCKS if gate_off else REQUIRED_BLOCKS if fixed is not None else REQUIRED_ASKED
+     within = blocks.replace("no file the checks", "no file of second_opinion.files the checks")
+     required = "" if not opinion.required else blocks if opinion.files is None else within
+     return INSTRUCTION.format(name=opinion.name, state=ASKED_WORDS if fixed is None else fixed.sentence,

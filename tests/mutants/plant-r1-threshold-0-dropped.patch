@@ -1,0 +1,17 @@
+Behaviour: a rule at threshold 0 is read as a wrong threshold and falls back to 60, so the state threshold-0 refuses nothing at any entry point (class C: the state x every entry point; assertion 4 should hold no pass)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: second look, r-1 (class C, threshold 0 disabled consistently)
+
+diff --git a/src/headrace/config_enforcement_keys.py b/src/headrace/config_enforcement_keys.py
+index 125a9649..c5dfb832 100644
+--- a/src/headrace/config_enforcement_keys.py
++++ b/src/headrace/config_enforcement_keys.py
+@@ -29,7 +29,7 @@ CHECK_TYPES = row("enforcement.rules[].check_type").choices
+ def threshold_ok(value: Any) -> bool:
+     """Valid values for the go-ahead threshold and enforcement rule thresholds: a number not less than 0 (booleans and
+     NaN excluded); 0 blocks everything (config_enforcement.is_valid_threshold gives this one)"""
+-    return isinstance(value, (int, float)) and not isinstance(value, bool) and value >= 0
++    return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0
+ 
+ 
+ # The validation of each kind of value a rule holds, and the words a message says the value should be

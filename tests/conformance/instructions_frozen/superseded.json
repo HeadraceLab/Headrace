@@ -1,0 +1,132 @@
+{
+ "superseded": [
+  {
+   "set": "superseded/2026-12-12-b0c6dc45",
+   "made": "2026-12-12, from b0c6dc45 (repair/ra-20261212); main 5fb29c31 gives the same six texts byte for byte",
+   "superseded_on": "2026-12-12",
+   "reason": "every value from the rules file is quoted in the instructions (the designer's answer 1 of 2026-12-12); the naming style joined by | (already in b0c6dc45) changes none of these six texts, since none of the three projects writes a naming override",
+   "files": [
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/Exposed.plain.txt",
+     "sha256": "69b4d7b648913fc0f123725227afb218970528763c7038f7c3cd926fbbd35748"
+    },
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/Exposed.roots.txt",
+     "sha256": "0c47c6fd37383ca03708b2fa4963af39d14cd07cb03e50f6acec3da91554cfb5"
+    },
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/MediatR.plain.txt",
+     "sha256": "ec4b672f9dcedea8bf2b63ed604f42cedb291b7d3a8e9d347a272c24f44b981f"
+    },
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/MediatR.roots.txt",
+     "sha256": "d07f61f9a527524bab9773f5d5134f777315900879ff4cf1df6e952132912401"
+    },
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/framework.plain.txt",
+     "sha256": "66f336ae037245dbdf9da17e7f15c81bb8467f07b1345c53f554efcbded73f21"
+    },
+    {
+     "file": "superseded/2026-12-12-b0c6dc45/framework.roots.txt",
+     "sha256": "ec25964e85805a1532253624fb9cfff7e455d5a3b7163843f8aaad1421b09e80"
+    }
+   ]
+  },
+  {
+   "set": "superseded/2026-12-12-89efb888",
+   "made": "2026-12-12, from 89efb888 (repair/ra2-20261212): the texts of that branch with every value of free text, a path or a pattern quoted, on the instructions of before the size limits by language family; they were its current texts and never reached main",
+   "superseded_on": "2026-12-17",
+   "reason": "the branch was carried to main e92897a5, whose size sentence gives the limits of the project's primary language family (design A of the defragmentation), and the designer's answers of 2026-12-17 were built (the project directory quoted, the look-alikes of the quote written as quotes, no apostrophe of the server's own); for Exposed the kept empty files were found again (projects.json), since the size sentence now reads the project's primary family",
+   "files": [
+    {
+     "file": "superseded/2026-12-12-89efb888/Exposed.plain.txt",
+     "sha256": "3257c3ab407e1a961dd6256016a9c212a5fc34cfdf340db71a451ab6674fd687"
+    },
+    {
+     "file": "superseded/2026-12-12-89efb888/Exposed.roots.txt",
+     "sha256": "13df02dcca33185bf5abbeaf008673327b5d565779b82a6e6cf90c6ad14daf25"
+    },
+    {
+     "file": "superseded/2026-12-12-89efb888/MediatR.plain.txt",
+     "sha256": "51483cea3b9685f26861682d73dddde5b248c8dbaf76c757ea02b4010e390fb3"
+    },
+    {
+     "file": "superseded/2026-12-12-89efb888/MediatR.roots.txt",
+     "sha256": "1fc253f2e5a79225de962d4865a271fd2c514a46c346c630367d78c787dbb9f7"
+    },
+    {
+     "file": "superseded/2026-12-12-89efb888/framework.plain.txt",
+     "sha256": "1d5fcadbcf6855ac082c2500e63dde623803343ceed85409fe073daed30dc4e6"
+    },
+    {
+     "file": "superseded/2026-12-12-89efb888/framework.roots.txt",
+     "sha256": "c10ffc7b81c0b9f4e0dc967e5bbb1b9ba2c8cac5166cc63891b7bdd5d32d6f1d"
+    }
+   ]
+  },
+  {
+   "set": "superseded/2026-12-17-e92897a5",
+   "made": "2026-12-17, from main e92897a5 (no value quoted), with the kept rules and the empty files of projects.json as they are since 2026-12-17: what main sent for the three projects on the day this line was carried to it. Main held no frozen instructions; the set is kept as the record of the texts this change replaces on main",
+   "superseded_on": "2026-12-17",
+   "reason": "every value from the rules file is quoted in the instructions (the designer's answer 1 of 2026-12-12), and his answers of 2026-12-17 (the project directory quoted, the look-alikes of the quote written as quotes, no apostrophe of the server's own)",
+   "files": [
+    {
+     "file": "superseded/2026-12-17-e92897a5/Exposed.plain.txt",
+     "sha256": "d38d5408e6b3ca762cbbab1217b51773ec047e7262e4d8e5c86cb67b1dfb007e"
+    },
+    {
+     "file": "superseded/2026-12-17-e92897a5/Exposed.roots.txt",
+     "sha256": "b134c34a67e0fc723940b562ddf95438d30982028e97f3971f9325a44be42173"
+    },
+    {
+     "file": "superseded/2026-12-17-e92897a5/MediatR.plain.txt",
+     "sha256": "72d117c25627bebd79ac6eee59a5ebaf7d8408a2d4a9af03dd7204b215df2f02"
+    },
+    {
+     "file": "superseded/2026-12-17-e92897a5/MediatR.roots.txt",
+     "sha256": "7bc7f331f979afca4d8c44ba230e8552a8ab4b8f452b64f233af3370f9290c1d"
+    },
+    {
+     "file": "superseded/2026-12-17-e92897a5/framework.plain.txt",
+     "sha256": "f3e853c2d46085cca7124281c449ae445a4443b2f87c303aff48e20d5c150b3b"
+    },
+    {
+     "file": "superseded/2026-12-17-e92897a5/framework.roots.txt",
+     "sha256": "ab8c5e8c6e276f1a33a47b2e05ac95ad6e1aac1fbe4c53a50e17b21b31e6516b"
+    }
+   ]
+  },
+  {
+   "set": "superseded/2026-12-18-911fc68e",
+   "made": "2026-12-17, from 2c68f56f (repair/ra2-20261217), made again byte for byte on 911fc68e on 2026-12-18: the current texts of the branch before the work order w70",
+   "superseded_on": "2026-12-18",
+   "reason": "a path is quoted by its origin (the designer's answer 5 of 2026-12-18: a quote means a word that did not come from Headrace itself; the lead's ruling A of that day): the rules file found at Headrace's default place is its own fixed name and is written bare, .headrace/rules.yaml for '.headrace/rules.yaml' in the first line of the six texts, two characters shorter; no other line of the six changes",
+   "files": [
+    {
+     "file": "superseded/2026-12-18-911fc68e/Exposed.plain.txt",
+     "sha256": "a7c2de9830ce82918889871372d6eff9397a172cb10a6e930325fa04045867d9"
+    },
+    {
+     "file": "superseded/2026-12-18-911fc68e/Exposed.roots.txt",
+     "sha256": "f2e7fba1f8a6c0d5a2ad2ca9f02bb2ef709d3464a6aee790ebba881b3d668d69"
+    },
+    {
+     "file": "superseded/2026-12-18-911fc68e/MediatR.plain.txt",
+     "sha256": "7deed519b339fe535500b2efcd86174bb1abd0c72080f77c6d9ae43b9b97d55e"
+    },
+    {
+     "file": "superseded/2026-12-18-911fc68e/MediatR.roots.txt",
+     "sha256": "b772bef14e99409e1889bc2b1ce0dcdcb86bd760ed81bd662729bd84418830f1"
+    },
+    {
+     "file": "superseded/2026-12-18-911fc68e/framework.plain.txt",
+     "sha256": "c84731107c28a70c8c28f47c19183bdfe53c69ec423d2cee63f39760dfd705bd"
+    },
+    {
+     "file": "superseded/2026-12-18-911fc68e/framework.roots.txt",
+     "sha256": "1abfd25c951c6f1ddc366b183e1e656e21dcef6ac55d21dd79241a5c53d0d2ad"
+    }
+   ]
+  }
+ ]
+}

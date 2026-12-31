@@ -1,0 +1,8396 @@
+{
+ "own": {
+  "cpp/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "cpp/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "cpp/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/lib-include": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/include/app/services/views/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ]
+   ]
+  },
+  "cpp/mirror-one": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/gui/models/**"
+    ]
+   ]
+  },
+  "cpp/mirrors-both": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/ui/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ]
+   ]
+  },
+  "cpp/mirrors-models": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/new-mirror-first": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ]
+   ]
+  },
+  "cpp/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "cpp/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "cpp/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q3": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/services/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q5": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/core/**, src/gui/core/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/models/**"
+    ]
+   ]
+  },
+  "cpp/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "cpp/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "cpp/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "cpp/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "csharp/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/Shop/a/views/models/**"
+    ]
+   ]
+  },
+  "csharp/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/other/services/models/**"
+    ]
+   ]
+  },
+  "csharp/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/b/services/models/**"
+    ]
+   ]
+  },
+  "csharp/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/models/**"
+    ]
+   ]
+  },
+  "csharp/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "csharp/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "csharp/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/views/**, src/Shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ]
+   ]
+  },
+  "csharp/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/Shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "csharp/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/web/views/models/**"
+    ]
+   ]
+  },
+  "csharp/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/Shop/models/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/views/models/**"
+    ]
+   ]
+  },
+  "csharp/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "lib/src/Shop/views/models/**, src/Shop/views/models/**"
+    ]
+   ]
+  },
+  "go/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "b/models/views/**"
+    ],
+    [
+     "models",
+     "a/views/models/**"
+    ]
+   ]
+  },
+  "go/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "views/models/services/**"
+    ],
+    [
+     "models",
+     "other/services/models/**"
+    ]
+   ]
+  },
+  "go/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "c/models/views/**"
+    ],
+    [
+     "services",
+     "a/views/services/**"
+    ],
+    [
+     "models",
+     "b/services/models/**"
+    ]
+   ]
+  },
+  "go/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "models/**"
+    ]
+   ]
+  },
+  "go/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "go/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "go/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**, views/admin/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ]
+   ]
+  },
+  "go/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "ui/services/models/**"
+    ]
+   ]
+  },
+  "go/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "web/views/services/**"
+    ],
+    [
+     "models",
+     "web/views/models/**"
+    ]
+   ]
+  },
+  "go/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/models/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "views/models/**"
+    ]
+   ]
+  },
+  "go/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "lib/views/models/**, views/models/**"
+    ]
+   ]
+  },
+  "js/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "js/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "js/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "js/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "js/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "js/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "js/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "js/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "js/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "js/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "js/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "jvm/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/a/views/models/**"
+    ]
+   ]
+  },
+  "jvm/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/other/services/models/**"
+    ]
+   ]
+  },
+  "jvm/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/b/services/models/**"
+    ]
+   ]
+  },
+  "jvm/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/models/**"
+    ]
+   ]
+  },
+  "jvm/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "jvm/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "jvm/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/views/**, src/main/java/shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ]
+   ]
+  },
+  "jvm/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/main/java/shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "jvm/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/web/views/models/**"
+    ]
+   ]
+  },
+  "jvm/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/main/java/shop/models/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/views/models/**"
+    ]
+   ]
+  },
+  "jvm/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "lib/src/main/java/shop/views/models/**, src/main/java/shop/views/models/**"
+    ]
+   ]
+  },
+  "php/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "php/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "php/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "php/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "php/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "php/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "php/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "php/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "php/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "php/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "php/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "python/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "b/models/views/**"
+    ],
+    [
+     "models",
+     "a/views/models/**"
+    ]
+   ]
+  },
+  "python/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "views/models/services/**"
+    ],
+    [
+     "models",
+     "other/services/models/**"
+    ]
+   ]
+  },
+  "python/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "c/models/views/**"
+    ],
+    [
+     "services",
+     "a/views/services/**"
+    ],
+    [
+     "models",
+     "b/services/models/**"
+    ]
+   ]
+  },
+  "python/graph-carve": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/pkg/mid/services/**"
+    ],
+    [
+     "models",
+     "src/pkg/top/Views/Models/**"
+    ]
+   ]
+  },
+  "python/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "models/**"
+    ]
+   ]
+  },
+  "python/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "python/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "python/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**, views/admin/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ]
+   ]
+  },
+  "python/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "ui/services/models/**"
+    ]
+   ]
+  },
+  "python/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "web/views/services/**"
+    ],
+    [
+     "models",
+     "web/views/models/**"
+    ]
+   ]
+  },
+  "python/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/models/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "views/models/**"
+    ]
+   ]
+  },
+  "python/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "lib/views/models/**, views/models/**"
+    ]
+   ]
+  },
+  "r/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "R/b/models/views/**"
+    ],
+    [
+     "models",
+     "R/a/views/models/**"
+    ]
+   ]
+  },
+  "r/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/views/models/services/**"
+    ],
+    [
+     "models",
+     "R/other/services/models/**"
+    ]
+   ]
+  },
+  "r/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/c/models/views/**"
+    ],
+    [
+     "services",
+     "R/a/views/services/**"
+    ],
+    [
+     "models",
+     "R/b/services/models/**"
+    ]
+   ]
+  },
+  "r/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/models/**"
+    ]
+   ]
+  },
+  "r/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/app/services/**"
+    ],
+    [
+     "models",
+     "R/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "r/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/app/services/**"
+    ],
+    [
+     "models",
+     "R/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "r/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/views/**, R/views/admin/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ]
+   ]
+  },
+  "r/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "R/ui/services/models/**"
+    ]
+   ]
+  },
+  "r/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/web/views/services/**"
+    ],
+    [
+     "models",
+     "R/web/views/models/**"
+    ]
+   ]
+  },
+  "r/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/R/models/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/views/models/**"
+    ]
+   ]
+  },
+  "r/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/views/models/**, lib/R/views/models/**"
+    ]
+   ]
+  },
+  "rust/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "rust/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "rust/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "rust/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "rust/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "rust/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "rust/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "rust/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "rust/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "rust/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "rust/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "swift/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/a/views/models/**"
+    ]
+   ]
+  },
+  "swift/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/other/services/models/**"
+    ]
+   ]
+  },
+  "swift/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/b/services/models/**"
+    ]
+   ]
+  },
+  "swift/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/models/**"
+    ]
+   ]
+  },
+  "swift/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "swift/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "swift/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/views/**, Sources/Shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ]
+   ]
+  },
+  "swift/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "Sources/Shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "swift/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/web/views/models/**"
+    ]
+   ]
+  },
+  "swift/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/Sources/Shop/models/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/views/models/**"
+    ]
+   ]
+  },
+  "swift/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/views/models/**, lib/Sources/Shop/views/models/**"
+    ]
+   ]
+  }
+ },
+ "tree-sitter": {
+  "cpp/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "cpp/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "cpp/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A1m-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-A2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, include/**/views/**, src/dao/controllers/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B1m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "src/services/repositories/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C2": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-B2m-C2m": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "repositories",
+     "include/**/dao/**, include/**/repositories/**, src/services/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, include/**/models/**, src/dao/entities/**, src/services/models/**"
+    ]
+   ]
+  },
+  "cpp/gen-C1": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C1m": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C2": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen-C2m": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "include/**/controllers/**, src/dao/controllers/**"
+    ],
+    [
+     "models",
+     "include/**/entities/**, src/dao/entities/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1m": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-A1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/views/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1m": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/gen2-U1m-W1m-P": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/gui/**, include/**/ui/**, include/**/web/**, src/web/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/ui/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/gui/repositories/**"
+    ]
+   ]
+  },
+  "cpp/lib-include": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/include/app/services/views/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ]
+   ]
+  },
+  "cpp/mirror-one": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/gui/models/**"
+    ]
+   ]
+  },
+  "cpp/mirrors-both": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "include/**/views/**, src/ui/**"
+    ],
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ]
+   ]
+  },
+  "cpp/mirrors-models": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/new-mirror-first": {
+   "graph": false,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/views/services/**"
+    ],
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ]
+   ]
+  },
+  "cpp/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "cpp/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "cpp/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q1": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/services/**, src/services/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q3": {
+   "graph": true,
+   "layers": [
+    [
+     "repositories",
+     "include/**/repositories/**, src/repositories/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/views/services/models/**"
+    ]
+   ]
+  },
+  "cpp/safe-q5": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "include/**/core/**, src/gui/core/**"
+    ],
+    [
+     "models",
+     "include/**/models/**, src/models/**"
+    ]
+   ]
+  },
+  "cpp/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "cpp/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "cpp/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "cpp/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "cpp/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "csharp/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/Shop/a/views/models/**"
+    ]
+   ]
+  },
+  "csharp/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/other/services/models/**"
+    ]
+   ]
+  },
+  "csharp/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/b/services/models/**"
+    ]
+   ]
+  },
+  "csharp/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/models/**"
+    ]
+   ]
+  },
+  "csharp/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "csharp/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "csharp/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/Shop/views/**, src/Shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ]
+   ]
+  },
+  "csharp/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/Shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "csharp/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/web/views/models/**"
+    ]
+   ]
+  },
+  "csharp/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/Shop/models/views/**"
+    ],
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "src/Shop/views/models/**"
+    ]
+   ]
+  },
+  "csharp/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/Shop/services/**"
+    ],
+    [
+     "models",
+     "lib/src/Shop/views/models/**, src/Shop/views/models/**"
+    ]
+   ]
+  },
+  "go/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "b/models/views/**"
+    ],
+    [
+     "models",
+     "a/views/models/**"
+    ]
+   ]
+  },
+  "go/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "views/models/services/**"
+    ],
+    [
+     "models",
+     "other/services/models/**"
+    ]
+   ]
+  },
+  "go/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "c/models/views/**"
+    ],
+    [
+     "services",
+     "a/views/services/**"
+    ],
+    [
+     "models",
+     "b/services/models/**"
+    ]
+   ]
+  },
+  "go/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "models/**"
+    ]
+   ]
+  },
+  "go/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "go/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "go/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**, views/admin/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ]
+   ]
+  },
+  "go/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "ui/services/models/**"
+    ]
+   ]
+  },
+  "go/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "web/views/services/**"
+    ],
+    [
+     "models",
+     "web/views/models/**"
+    ]
+   ]
+  },
+  "go/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/models/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "views/models/**"
+    ]
+   ]
+  },
+  "go/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "lib/views/models/**, views/models/**"
+    ]
+   ]
+  },
+  "js/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "js/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "js/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "js/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "js/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "js/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "js/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "js/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "js/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "js/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "js/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "jvm/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/a/views/models/**"
+    ]
+   ]
+  },
+  "jvm/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/other/services/models/**"
+    ]
+   ]
+  },
+  "jvm/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/b/services/models/**"
+    ]
+   ]
+  },
+  "jvm/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/models/**"
+    ]
+   ]
+  },
+  "jvm/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "jvm/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/app/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "jvm/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/main/java/shop/views/**, src/main/java/shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ]
+   ]
+  },
+  "jvm/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/main/java/shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "jvm/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/web/views/models/**"
+    ]
+   ]
+  },
+  "jvm/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/main/java/shop/models/views/**"
+    ],
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "src/main/java/shop/views/models/**"
+    ]
+   ]
+  },
+  "jvm/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/main/java/shop/services/**"
+    ],
+    [
+     "models",
+     "lib/src/main/java/shop/views/models/**, src/main/java/shop/views/models/**"
+    ]
+   ]
+  },
+  "php/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "php/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "php/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "php/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "php/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "php/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "php/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "php/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "php/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "php/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "php/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "python/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "b/models/views/**"
+    ],
+    [
+     "models",
+     "a/views/models/**"
+    ]
+   ]
+  },
+  "python/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "views/models/services/**"
+    ],
+    [
+     "models",
+     "other/services/models/**"
+    ]
+   ]
+  },
+  "python/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "c/models/views/**"
+    ],
+    [
+     "services",
+     "a/views/services/**"
+    ],
+    [
+     "models",
+     "b/services/models/**"
+    ]
+   ]
+  },
+  "python/graph-carve": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/pkg/mid/services/**"
+    ],
+    [
+     "models",
+     "src/pkg/top/Views/Models/**"
+    ]
+   ]
+  },
+  "python/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "models/**"
+    ]
+   ]
+  },
+  "python/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "python/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "app/services/**"
+    ],
+    [
+     "models",
+     "app/views/explore/models/**"
+    ]
+   ]
+  },
+  "python/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "views/**, views/admin/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ]
+   ]
+  },
+  "python/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "ui/services/models/**"
+    ]
+   ]
+  },
+  "python/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "web/views/services/**"
+    ],
+    [
+     "models",
+     "web/views/models/**"
+    ]
+   ]
+  },
+  "python/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/models/views/**"
+    ],
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "views/models/**"
+    ]
+   ]
+  },
+  "python/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "services/**"
+    ],
+    [
+     "models",
+     "lib/views/models/**, views/models/**"
+    ]
+   ]
+  },
+  "r/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "R/b/models/views/**"
+    ],
+    [
+     "models",
+     "R/a/views/models/**"
+    ]
+   ]
+  },
+  "r/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/views/models/services/**"
+    ],
+    [
+     "models",
+     "R/other/services/models/**"
+    ]
+   ]
+  },
+  "r/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/c/models/views/**"
+    ],
+    [
+     "services",
+     "R/a/views/services/**"
+    ],
+    [
+     "models",
+     "R/b/services/models/**"
+    ]
+   ]
+  },
+  "r/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/models/**"
+    ]
+   ]
+  },
+  "r/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/app/services/**"
+    ],
+    [
+     "models",
+     "R/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "r/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/app/services/**"
+    ],
+    [
+     "models",
+     "R/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "r/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "R/views/**, R/views/admin/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ]
+   ]
+  },
+  "r/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "R/ui/services/models/**"
+    ]
+   ]
+  },
+  "r/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/web/views/services/**"
+    ],
+    [
+     "models",
+     "R/web/views/models/**"
+    ]
+   ]
+  },
+  "r/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/R/models/views/**"
+    ],
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/views/models/**"
+    ]
+   ]
+  },
+  "r/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "R/services/**"
+    ],
+    [
+     "models",
+     "R/views/models/**, lib/R/views/models/**"
+    ]
+   ]
+  },
+  "rust/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "src/b/models/views/**"
+    ],
+    [
+     "models",
+     "src/a/views/models/**"
+    ]
+   ]
+  },
+  "rust/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/views/models/services/**"
+    ],
+    [
+     "models",
+     "src/other/services/models/**"
+    ]
+   ]
+  },
+  "rust/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/c/models/views/**"
+    ],
+    [
+     "services",
+     "src/a/views/services/**"
+    ],
+    [
+     "models",
+     "src/b/services/models/**"
+    ]
+   ]
+  },
+  "rust/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/models/**"
+    ]
+   ]
+  },
+  "rust/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "rust/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/app/services/**"
+    ],
+    [
+     "models",
+     "src/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "rust/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "src/views/**, src/views/admin/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ]
+   ]
+  },
+  "rust/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "src/ui/services/models/**"
+    ]
+   ]
+  },
+  "rust/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/web/views/services/**"
+    ],
+    [
+     "models",
+     "src/web/views/models/**"
+    ]
+   ]
+  },
+  "rust/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/src/models/views/**"
+    ],
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "src/views/models/**"
+    ]
+   ]
+  },
+  "rust/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "src/services/**"
+    ],
+    [
+     "models",
+     "lib/src/views/models/**, src/views/models/**"
+    ]
+   ]
+  },
+  "swift/both-ways": {
+   "graph": true,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/b/models/views/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/a/views/models/**"
+    ]
+   ]
+  },
+  "swift/both-ways-inside": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/views/models/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/other/services/models/**"
+    ]
+   ]
+  },
+  "swift/circle": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/c/models/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/a/views/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/b/services/models/**"
+    ]
+   ]
+  },
+  "swift/no-nesting": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/models/**"
+    ]
+   ]
+  },
+  "swift/no-own-file": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "swift/one-level": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/app/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/app/views/explore/models/**"
+    ]
+   ]
+  },
+  "swift/same-layer": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "Sources/Shop/views/**, Sources/Shop/views/admin/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ]
+   ]
+  },
+  "swift/several-levels": {
+   "graph": true,
+   "layers": [
+    [
+     "models",
+     "Sources/Shop/ui/services/models/**"
+    ]
+   ]
+  },
+  "swift/two-inner": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/web/views/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/web/views/models/**"
+    ]
+   ]
+  },
+  "swift/two-roots-crossed": {
+   "graph": false,
+   "layers": [
+    [
+     "presentation",
+     "lib/Sources/Shop/models/views/**"
+    ],
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/views/models/**"
+    ]
+   ]
+  },
+  "swift/two-roots-same": {
+   "graph": true,
+   "layers": [
+    [
+     "services",
+     "Sources/Shop/services/**"
+    ],
+    [
+     "models",
+     "Sources/Shop/views/models/**, lib/Sources/Shop/views/models/**"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,1607 @@
+{
+ "plain": {
+  ".": {
+   "total_files": 7,
+   "total_functions": 6,
+   "total_violations": 8,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 2,
+   "max_risk_score": 45,
+   "verdict": "❌ 2 files do not pass: src/case.py, src/views/show.py; 1 file not checked (exempt 1)",
+   "files_checked": 6,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 45,
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 45,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 15,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 15,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, the project language is python; set --language rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project language is python; set --language rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "limits": {
+  ".": {
+   "total_files": 6,
+   "total_functions": 5,
+   "total_violations": 6,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 1,
+   "max_risk_score": 45,
+   "verdict": "❌ 1 file does not pass: src/case.py; 1 file not checked (exempt 1)",
+   "files_checked": 5,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 45,
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 45,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 15,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 15,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, the project language is python; set --language rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project language is python; set --language rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 6,
+    "total_functions": 5,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "baseline": {
+  ".": {
+   "total_files": 7,
+   "total_functions": 6,
+   "total_violations": 8,
+   "total_cycles": 0,
+   "go_ahead": true,
+   "failed_files": 0,
+   "max_risk_score": 10,
+   "verdict": "✅ all 6 checked files pass; 1 file not checked (exempt 1)",
+   "files_checked": 6,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "baseline": {
+    "file": ".headrace/baseline.json",
+    "known": 7,
+    "new": 0,
+    "worsened": 1,
+    "fixed": 0,
+    "moved_from": {
+     "src/case.py": "src/origin.py"
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    },
+    "baseline": {
+     "file": ".headrace/baseline.json",
+     "known": 3,
+     "new": 0,
+     "worsened": 0,
+     "fixed": 0,
+     "moved_from": {
+      "src/case.py": "src/origin.py"
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    },
+    "baseline": {
+     "file": ".headrace/baseline.json",
+     "known": 0,
+     "new": 0,
+     "worsened": 0,
+     "fixed": 0
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 10,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    },
+    "baseline": {
+     "file": ".headrace/baseline.json",
+     "known": 1,
+     "new": 0,
+     "worsened": 1,
+     "fixed": 0
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 10,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, the project language is python; set --language rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project language is python; set --language rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "multi": {
+  ".": {
+   "total_files": 9,
+   "total_functions": 8,
+   "total_violations": 9,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 2,
+   "max_risk_score": 45,
+   "project_findings": 1,
+   "languages": {
+    "go": 1,
+    "python": 7,
+    "r": 1
+   },
+   "subprojects": {
+    "go": 1,
+    "r": 1
+   },
+   "verdict": "❌ 2 files do not pass: src/case.py, src/views/show.py; 1 project finding (ana/plot.png); 1 file not checked (exempt 1)",
+   "files_checked": 8,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 45,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 45,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 15,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 15,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "⏭️ not checked, the project languages are python, r and go; set --language python,r,go,rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project languages are python, r and go; set --language python,r,go,rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 9,
+    "total_functions": 8,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7,
+     "r": 1
+    },
+    "subprojects": {
+     "go": 1,
+     "r": 1
+    },
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "lenient": {
+  ".": {
+   "total_files": 7,
+   "total_functions": 6,
+   "total_violations": 8,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 2,
+   "max_risk_score": 45,
+   "verdict": "❌ 2 files do not pass: src/case.py, src/views/show.py; 1 file not checked (exempt 1)",
+   "files_checked": 6,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 45,
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 45,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 15,
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 15,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, the project language is python; set --language rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project language is python; set --language rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "detected": {
+  ".": {
+   "total_files": 10,
+   "total_functions": 9,
+   "total_violations": 10,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 2,
+   "max_risk_score": 45,
+   "project_findings": 1,
+   "languages": {
+    "go": 1,
+    "python": 7,
+    "r": 1,
+    "rust": 1
+   },
+   "subprojects": {
+    "go": 1,
+    "r": 1
+   },
+   "verdict": "❌ 2 files do not pass: src/case.py, src/views/show.py; 1 project finding (ana/plot.png); 1 file not checked (exempt 1)",
+   "files_checked": 9,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 0,
+    "by_extension": {}
+   }
+  }
+ },
+ "nesting": {
+  ".": {
+   "total_files": 8,
+   "total_functions": 7,
+   "total_violations": 9,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 2,
+   "max_risk_score": 55,
+   "languages": {
+    "go": 1,
+    "python": 7
+   },
+   "subprojects": {},
+   "verdict": "❌ 2 files do not pass: src/case.py, src/views/show.py; 1 file not checked (exempt 1)",
+   "files_checked": 7,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 4,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 55,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 55,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 4,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 0,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 2,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 10,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "✅ all files pass",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 10,
+     "go_ahead": true,
+     "risk_level": "low",
+     "violations_count": 2,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "⏭️ not checked, the project languages are python and go; set --language python,go,rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project languages are python and go; set --language python,go,rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 8,
+    "total_functions": 7,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "languages": {
+     "go": 1,
+     "python": 7
+    },
+    "subprojects": {},
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ },
+ "opinion": {
+  ".": {
+   "total_files": 7,
+   "total_functions": 6,
+   "total_violations": 14,
+   "total_cycles": 0,
+   "go_ahead": false,
+   "failed_files": 6,
+   "max_risk_score": 75,
+   "verdict": "❌ 6 files do not pass: src/case.py, src/fine.py, src/grow.py, src/repositories/store.py, src/views/show.py, tests/test_fine.py; 1 file not checked (exempt 1)",
+   "files_checked": 6,
+   "files_not_checked": {
+    "total": 1,
+    "by_kind": {
+     "exempt": 1
+    }
+   },
+   "unread_sources": {
+    "total": 1,
+    "by_extension": {
+     ".rs": 1
+    }
+   }
+  },
+  "src/case.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 4,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 75,
+    "verdict": "❌ 1 file does not pass: src/case.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/case.py",
+     "risk_score": 75,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 4,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)",
+      "second opinion of 'reviewer' (external commands are not enabled for this project on this host)"
+     ]
+    }
+   ]
+  },
+  "src/fine.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 1,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 30,
+    "verdict": "❌ 1 file does not pass: src/fine.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/fine.py",
+     "risk_score": 30,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 1,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)",
+      "second opinion of 'reviewer' (external commands are not enabled for this project on this host)"
+     ]
+    }
+   ]
+  },
+  "src/grow.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 3,
+    "total_cycles": 0,
+    "go_ahead": false,
+    "failed_files": 1,
+    "max_risk_score": 45,
+    "verdict": "❌ 1 file does not pass: src/grow.py",
+    "files_checked": 1,
+    "files_not_checked": {
+     "total": 0,
+     "by_kind": {}
+    }
+   },
+   "files": [
+    {
+     "file": "src/grow.py",
+     "risk_score": 45,
+     "go_ahead": false,
+     "risk_level": "high",
+     "violations_count": 3,
+     "skipped_checks": [
+      "layer dependencies (the file matches no layer)",
+      "second opinion of 'reviewer' (external commands are not enabled for this project on this host)"
+     ]
+    }
+   ]
+  },
+  "src/legacy.py": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ exempt from checks: src/legacy.py (kept as it is)",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "exempt": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/legacy.py",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "file exempt: kept as it is"
+     ]
+    }
+   ]
+  },
+  "src/tool.rs": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, the project language is python; set --language rust to check Rust files: src/tool.rs",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "no checks for its type": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/tool.rs",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (the project language is python; set --language rust to check Rust files)"
+     ]
+    }
+   ]
+  },
+  "src/bundle.min.js": {
+   "summary": {
+    "total_files": 7,
+    "total_functions": 6,
+    "total_violations": 0,
+    "total_cycles": 0,
+    "go_ahead": true,
+    "failed_files": 0,
+    "max_risk_score": 0,
+    "verdict": "⏭️ not checked, generated file: minified JavaScript: src/bundle.min.js",
+    "files_checked": 0,
+    "files_not_checked": {
+     "total": 1,
+     "by_kind": {
+      "minified": 1
+     }
+    }
+   },
+   "files": [
+    {
+     "file": "src/bundle.min.js",
+     "risk_score": 0,
+     "go_ahead": true,
+     "risk_level": "not_checked",
+     "violations_count": 0,
+     "skipped_checks": [
+      "all checks (generated file: minified JavaScript)"
+     ]
+    }
+   ]
+  }
+ }
+}

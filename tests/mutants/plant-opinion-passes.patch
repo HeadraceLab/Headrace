@@ -1,0 +1,13 @@
+Behaviour: the finding of a required opinion that was not given is info, so a checked file passes (assertion 4)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant (class C: a required opinion not enabled), the lead's ruling on the guards review
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: src/headrace/core_second_opinion.py:259); the same lines, moved
+
+diff --git a/src/headrace/core_second_opinion.py b/src/headrace/core_second_opinion.py
+--- a/src/headrace/core_second_opinion.py
++++ b/src/headrace/core_second_opinion.py
+@@ -211,3 +211,3 @@ class SecondOpinion:
+         if self.required:
+-            violations.append(self.finding(rel, "error", REQUIRED.format(name=self.name, reason=outcome.sentence),
++            violations.append(self.finding(rel, "info", REQUIRED.format(name=self.name, reason=outcome.sentence),
+                                            suggestion=outcome.advice))

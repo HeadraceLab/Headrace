@@ -1,0 +1,2742 @@
+{
+ "a directory inside": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a directory outside": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a directory outside, absolute": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a file inside": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a file nowhere": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a file outside": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py",
+    "fo.py"
+   ],
+   "exit": 1,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "❌ high risk (max 100/100): 1 of 2 files does not pass; 1 error, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 1,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ❌ does not pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py",
+    "fo.py"
+   ],
+   "exit": 1,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "❌ high risk (max 100/100): 1 of 2 files does not pass; 1 error, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 1,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ❌ does not pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py",
+    "fo.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "❌ 1 file does not pass: fo.py"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ❌ 1 file does not pass: fo.py"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py",
+    "fo.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "❌ high risk (max 100/100): 1 of 2 files does not pass; 1 error, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [
+    "fo.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "❌ high risk (max 100/100): 1 of 2 files does not pass; 1 error, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a loop": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "a loop of two": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "below the target": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "beside the target": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "hidden": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "ignored itself": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside the scope": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, a chain of two": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py",
+    "real/a.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): all 2 files pass; 0 errors, 2 warnings, 2 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, a chain to an excluded target": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, the target exempt": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "exempt": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (exempt 1); 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": "1 file not checked (exempt 1)",
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "exempt": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (exempt 1); 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": "1 file not checked (exempt 1)",
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "exempt": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ 1 checked file passes; 1 file not checked (exempt 1)"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ 1 checked file passes; 1 file not checked (exempt 1)"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {
+     "exempt": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (exempt 1); 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {
+     "exempt": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (exempt 1); 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, the target ignored": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, the target outside the scope": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "outside the scope": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (outside the scope 1); 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": "1 file not checked (outside the scope 1)",
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "outside the scope": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (outside the scope 1); 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": "1 file not checked (outside the scope 1)",
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {
+     "outside the scope": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ 1 checked file passes; 1 file not checked (outside the scope 1)"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ 1 checked file passes; 1 file not checked (outside the scope 1)"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {
+     "outside the scope": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (outside the scope 1); 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {
+     "outside the scope": 1
+    },
+    "total": 1
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 checked file passes; 1 file not checked (outside the scope 1); 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "inside, the target under a default exclusion": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "named as a default exclusion": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "named as the path": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): 1 file passes; 0 errors, 1 warning, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 15/100): 1 file passes; 0 errors, 1 warning, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "real/a.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "real/a.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): 1 file passes; 0 errors, 1 warning, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 15/100): 1 file passes; 0 errors, 1 warning, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "no link": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "nowhere": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "outside the scope": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "the only sources": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": [
+    "[headrace] WARNING: no python source files found under the project; the scan found no source files"
+   ]
+  },
+  "cli.check.json": {
+   "checked": [],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "⏭️ not checked: no file under . was checked"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [
+    "[headrace] WARNING: no python source files found under the project; the scan found no source files",
+    "warning: no code files found under ., nothing was checked"
+   ],
+   "verdict": "Verdict**: ⏭️ not checked: no file under . was checked"
+  },
+  "cli.check.sarif": {
+   "checked": [],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "⏭️ not checked: no file under . was checked"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [
+    "[headrace] WARNING: no python source files found under the project; the scan found no source files",
+    "warning: no code files found under ., nothing was checked"
+   ],
+   "verdict": "Verdict: ⏭️ not checked: no file under . was checked"
+  },
+  "cli.report.json": {
+   "checked": [],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "⏭️ not checked: no file under . was checked"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [
+    "[headrace] WARNING: no python source files found under the project; the scan found no source files",
+    "warning: no code files found under ., nothing was checked"
+   ],
+   "verdict": "Verdict**: ⏭️ not checked: no file under . was checked"
+  },
+  "mcp.check_project": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "⏭️ not checked: no file under . was checked"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "⏭️ not checked: no file under . was checked"
+  },
+  "mcp.scan_project": {
+   "warnings": [
+    "no python source files found under the project; the scan found no source files"
+   ]
+  }
+ },
+ "the parent of the root": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "the project root": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "two levels deep": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "under .git": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "under a default exclusion": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ },
+ "under an ignored directory": {
+  "cli.baseline": {
+   "exit": 0,
+   "stderr": []
+  },
+  "cli.check.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ pass"
+  },
+  "cli.check.sarif": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "notes": [],
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "cli.check.text": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict: ✅ pass"
+  },
+  "cli.report.json": {
+   "checked": [
+    "app/main.py"
+   ],
+   "exit": 0,
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ all files pass"
+  },
+  "cli.report.markdown": {
+   "count": null,
+   "exit": 0,
+   "links": [],
+   "stderr": [],
+   "verdict": "Verdict**: ✅ all files pass"
+  },
+  "mcp.check_project": {
+   "checked": [
+    "app/main.py"
+   ],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.check_project.summary": {
+   "checked": [],
+   "files_not_checked": {
+    "by_kind": {},
+    "total": 0
+   },
+   "links_not_entered": null,
+   "summary": "✅ low risk (max 5/100): 1 file passes; 0 errors, 0 warnings, 1 info"
+  },
+  "mcp.scan_project": {
+   "warnings": []
+  }
+ }
+}

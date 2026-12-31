@@ -1,0 +1,17 @@
+Behaviour: with enforcement off a write is said 'not blocking' and is blocked (assertion 6, claims; and 1, a write)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/enforcement.py b/src/headrace/enforcement.py
+index 3c567ea2..65aa9f04 100644
+--- a/src/headrace/enforcement.py
++++ b/src/headrace/enforcement.py
+@@ -257,7 +257,7 @@ class EnforcementLayer(_EnforcementPolicy, _EnforcementStatus):
+             rule_name, reason = block
+             if not getattr(self, "enabled", True):
+                 self._emit("on_warn", {"file": file_path, "risk_score": result.risk_score, "rule": rule_name})
+-                return True, f"enforcement layer disabled (enforcement.enabled is false), not blocking: {reason}", "warned"
++                return False, f"enforcement layer disabled (enforcement.enabled is false), not blocking: {reason}", "warned"
+             self._emit("on_block", {"file": file_path, "risk_score": result.risk_score, "rule": rule_name, "violations": violations})
+             return False, reason, "blocked"
+         

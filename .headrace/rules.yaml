@@ -1,0 +1,200 @@
+# Headrace's own rules: the layers of src/headrace, as its imports have them.
+#
+# This file states facts about the project and nothing else. It holds `layers`, the five per-language interface names
+# that duplicate detection is told about, the `scope` of the repository's own code, the early signal of the size
+# check (Python's, under `languages`), the one exemption (`exemptions`: the test-file check is off for the
+# repository's own code, with its reason), and the recorded exceptions to the size limits (`overrides`, at the end of the file):
+# naming, the size limits of every other file, the rest of duplication, unused imports and forbidden patterns keep the
+# built-in defaults (CONFIG.md, section 1), and tests/test_self_rules.py holds the file to that.
+#
+# A file belongs to the first layer whose pattern matches it. Below the front ends the package is a stack, and each
+# layer forbids every layer above it:
+#
+#   foundation < languages < check_base < scan < checks < engine < api < cli, mcp
+#
+# The command line and the MCP server sit side by side and do not import each other. The tests may import anything,
+# the example only the public API, the scripts nothing of Headrace (they run it as a program), and nothing in the package
+# imports any of the three.
+#
+# Two facts about packages hold as well: no layer of the package imports pickle, marshal or shelve, and only the scan
+# imports tree_sitter, an optional dependency.
+
+# The repository's own code: the package, the tests, the example script and the scripts. The example projects under
+# examples/<template>/ are projects of their own, one per template of `headrace init --template`, each with the rules
+# files that init writes for it, and tests/test_examples.py checks each under its own rules (one file of each is wrong
+# on purpose, and kept outside its project). Read as the repository's code they would be judged by rules that are not
+# theirs, so the scope leaves them out.
+scope:
+  - "src/**"
+  - "tests/**"
+  - "examples/*.py"
+  - "scripts/*.py"
+
+# The early signal (the designer's Phase 1, 2026-12-05): a Python file above 900 lines and within Python's built-in
+# limit of 1000 gets an info note, a signal to look at the file, not an order to split it; the signal stands one range
+# below the limit, as 400 stood below 500 before the limits went by language (the lead's ruling 7 of design A,
+# 2026-12-12). It is Python's own, written in Python's rules: with limits by language, a shared signal would lie above
+# the limits of other families (the lead's answer of 2026-12-12). The limits stay the built-in defaults.
+languages:
+  python:
+    size:
+      warn_file_lines: 900
+
+layers:
+  - name: tests
+    pattern: "tests/**"
+    forbidden_dependencies: []
+
+  - name: example                  # `from headrace import Headrace` and nothing else
+    pattern: "examples/**"
+    forbidden_dependencies: [tests, scripts, cli, mcp, engine, checks, scan, check_base, languages, foundation]
+
+  - name: scripts                  # the maintainers' scripts: they run Headrace as a program and import none of it
+    pattern: "scripts/**"
+    forbidden_dependencies: [tests, example, cli, mcp, api, engine, checks, scan, check_base, languages, foundation]
+
+  - name: cli                      # the command line and the Git hooks it installs
+    pattern: [src/headrace/cli.py, src/headrace/cli_*.py, src/headrace/hooks.py, src/headrace/hooks_unreadable.py,
+              src/headrace/hooks_others.py, src/headrace/__main__.py]
+    forbidden_dependencies: [tests, example, scripts, mcp]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: mcp                      # the MCP server and its tools
+    pattern: [src/headrace/mcp_*.py, src/headrace/tools/**]
+    forbidden_dependencies: [tests, example, scripts, cli]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: api                      # the public modules: the package, the Headrace facade, the enforcement layer,
+                                   # team rules and the benchmark
+    pattern: [src/headrace/__init__.py, src/headrace/guard.py, src/headrace/enforcement.py, src/headrace/enforcement_policy.py,
+              src/headrace/enforcement_status.py,
+              src/headrace/guard_checks.py, src/headrace/guard_analysis.py, src/headrace/guard_sync.py,
+              src/headrace/git_state.py, src/headrace/git_config.py, src/headrace/team.py, src/headrace/team_records.py,
+              src/headrace/benchmark.py]
+    forbidden_dependencies: [tests, example, scripts, cli, mcp]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: foundation               # paths, safe file access (the one reader of repository files), ignore rules,
+                                   # language detection, the table of languages, logging, the small JSON Schema
+                                   # validator, the one table of what may be built from a text that was read and the
+                                   # one reader of YAML (repair line R-E), the lookup of a program, the one
+                                   # judgement of inside the project (K2)
+    pattern: [src/headrace/utils.py, src/headrace/_version.py, src/headrace/cache_keys.py, src/headrace/cycle_search.py,
+              src/headrace/derived.py, src/headrace/detected_by_files.py, src/headrace/detected_languages.py, src/headrace/detection.py,
+              src/headrace/gitignore.py,
+              src/headrace/gitignore_patterns.py, src/headrace/gitignore_sets.py, src/headrace/globs.py,
+              src/headrace/jvm_detection.py, src/headrace/languages.py, src/headrace/language_*.py, src/headrace/log.py,
+              src/headrace/parse_isolation.py, src/headrace/json_schema_subset.py,
+              src/headrace/prescreen.py, src/headrace/project_paths.py, src/headrace/project_place.py,
+              src/headrace/python_syntax.py,
+              src/headrace/project_roots.py,
+              src/headrace/repository_files.py, src/headrace/result_notes.py, src/headrace/safe_io.py,
+              src/headrace/source_walk.py, src/headrace/source_walk_r.py, src/headrace/source_links.py,
+              src/headrace/build_file_patterns.py, src/headrace/budgets.py, src/headrace/yaml_reading.py,
+              src/headrace/host_programs.py,
+              src/headrace/file_view.py, src/headrace/host.py,
+              src/headrace/children.py, src/headrace/git_runs.py,
+              src/headrace/thread_mask.py, src/headrace/unsearchable.py, src/headrace/visible.py]
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api, engine, checks, scan, check_base, languages]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: check_base               # what the scan and every check share: the violation record, the path, test and
+                                   # source predicates, the size measures, the table of the rules file's keys (and which is unknown), the shape
+                                   # of its lists' append form, and the r section of the rules file
+    pattern: [src/headrace/checkers/base.py, src/headrace/checkers/family_test_rules.py,
+              src/headrace/checkers/path_globs.py, src/headrace/checkers/python_source.py,
+              src/headrace/checkers/js_source.py, src/headrace/checkers/size.py, src/headrace/checkers/nesting.py,
+              src/headrace/config_keys.py, src/headrace/config_own_keys.py,
+              src/headrace/config_keys_instructions.py, src/headrace/config_form.py, src/headrace/config_r.py]
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api, engine, checks, scan]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: checks                   # the checkers
+    pattern: src/headrace/checkers/**
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api, engine]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: engine                   # the rules, the check pipeline and its report, the baseline, layer inference, trend
+    pattern: [src/headrace/core.py, src/headrace/core_*.py, src/headrace/checker.py, src/headrace/config.py,
+              src/headrace/config_*.py, src/headrace/baseline.py, src/headrace/baseline_file.py, src/headrace/skip_notes.py,
+              src/headrace/rule_ui.py,
+              src/headrace/rule_templates_*.py, src/headrace/layer_graph_infer.py, src/headrace/layer_graph_units.py,
+              src/headrace/layer_subprojects.py,
+              src/headrace/trend.py, src/headrace/dep_graph.py]
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+  - name: scan                     # the project scan and its cache, import resolution, the dependency graph and its
+                                   # diagrams, graph.json and its validation, and the tree-sitter path
+    pattern: [src/headrace/scanner.py, src/headrace/scanning.py, src/headrace/scan_cache.py, src/headrace/scan_links.py,
+              src/headrace/scan_entries/**,
+              src/headrace/python_scan.py, src/headrace/js_scan.py, src/headrace/ts_*.py, src/headrace/tree_sitter_parser.py,
+              src/headrace/content_hash.py, src/headrace/file_info.py, src/headrace/project_map.py,
+              src/headrace/resolution.py, src/headrace/sync.py, src/headrace/sync_graph.py, src/headrace/go_symbols.py,
+              src/headrace/jvm_packages.py, src/headrace/incremental.py, src/headrace/parallel.py,
+              src/headrace/graph_json.py, src/headrace/graph_json_format.py, src/headrace/graph_json_schema.py,
+              src/headrace/graph_validate.py, src/headrace/visualization.py,
+              src/headrace/subprojects.py,
+              src/headrace/rust_cycles.py]
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api, engine, checks]
+    forbidden_packages: [pickle, marshal, shelve]
+
+  - name: languages                # the lexers, recognizers and project models of each language
+    pattern: src/headrace/**
+    forbidden_dependencies: [tests, example, scripts, cli, mcp, api, engine, checks, scan, check_base]
+    forbidden_packages: [pickle, marshal, shelve, tree_sitter]
+
+# Names that a project convention repeats on purpose (CONFIG.md, section 5): each is one per-language interface, defined
+# under the same name for each language, and docs/API.md documents it for the modules that are public.
+duplication:
+  ignore:
+    # Each recognizer module (cpp_files, csharp_symbols, jvm_symbols, php_symbols, rust_symbols, swift_symbols)
+    # states the duplicate rule of CONFIG.md section 5 for its language under this name, and each family's scan
+    # entry and duplicate check call their own language's function.
+    - takes_part_in_duplicates
+    # The referenced_names entry field of the C#, Java/Kotlin and Swift scan entries, computed per language by the
+    # function of that name in csharp_references, jvm_symbols and swift_symbols, and its companion reference_lines
+    # (the line of each first use, C# and Swift).
+    - referenced_names
+    - reference_lines
+    # The family project models read their manifest with parse_manifest (rust_crates: Cargo.toml, php_packages:
+    # composer.json) and split an import record with split_import (php_packages, r_packages).
+    - parse_manifest
+    - split_import
+
+# The test-file check is off for the repository's own code (the designer's answer of 2026-12-06, section 5). The check
+# goes by file name: it asks whether a test file is named after a file. Headrace's suite is organised by behaviour, so
+# most modules are run through the module that imports them or through the command line, and the question that fits
+# is whether the suite reaches a module: tests/test_self_modules_reached.py asks it of every module of the package (a
+# module counts when the package's own imports reach it from a module a test file imports), with no list. The check
+# stays a check of the product by name; only Headrace's own use of it changes. Every file's result names the check as
+# not run, with this reason (`skipped_checks`). The reason closes with its review date, as the reasons of the size
+# exceptions below close with theirs (the designer's answers of 2026-12-07, point 5).
+exemptions:
+  - pattern: "**"
+    checks: [test_presence]
+    reason: >-
+      the suite is organised by behaviour, and the reachability test asks the question that fits it
+      (tests/test_self_modules_reached.py); looked at again by 2027-06-06
+
+# The recorded exceptions to the size limits (CONFIG.md, section 17). A size limit (lines per file, lines per function,
+# methods per class) is a signal to look at a file: a file over it costs its file points and fails nothing by itself,
+# and is not recorded here unless a different limit is being set for it; a file that needs a different limit needs its
+# entry, with its `reason` and review date (a deliberate change of limit is written down). An entry here says that a
+# file was looked at and is kept whole, and its `reason` says what the file is. The designer's limits (2026-12-05) bound
+# the records: an exception of the file's line count (E-1) for at most five files at a time, one of another limit by path
+# (E-2) for at most three patterns, each for six months at most; on the review date the file is divided by
+# responsibility or the entry is withdrawn. More files, more patterns or a later date are the designer's to allow. An
+# entry has no key for the review date, so the date closes the `reason`. The pattern names one file exactly.
+overrides:
+  # scripts/baseline_rerun.py, recorded on 2026-12-05 before the file came into the repository: E-1 for its lines
+  # (file 1 of 5) and E-2 for its functions (pattern 1 of 3). The numbers are a width for this one tool, looked at
+  # again on the review date; they are not fitted to its counts of today and are no target.
+  - pattern: "scripts/baseline_rerun.py"
+    reason: >-
+      the full-suite baseline runner, one command-line program kept as the designer wrote it: the preflight, the run,
+      the reading of its log, the standalone reruns and the report are the steps of one command; exceptions E-1 and
+      E-2, to be reviewed by 2027-06-05
+    max_file_lines: 1500
+    max_function_lines: 200
+

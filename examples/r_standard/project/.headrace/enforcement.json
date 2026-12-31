@@ -1,0 +1,28 @@
+{
+  "enforcement": {
+    "enabled": true,
+    "rules": [
+      {
+        "name": "pre_write_check",
+        "description": "check code quality before writing",
+        "check_type": "pre-write",
+        "threshold": 60,
+        "blocking": true
+      },
+      {
+        "name": "post_write_verify",
+        "description": "verify code quality after writing",
+        "check_type": "post-write",
+        "threshold": 80,
+        "blocking": false
+      },
+      {
+        "name": "critical_violations",
+        "description": "block high-risk code",
+        "check_type": "pre-write",
+        "threshold": 100,
+        "blocking": true
+      }
+    ]
+  }
+}

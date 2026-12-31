@@ -1,0 +1,7 @@
+{"headrace_baseline": 4, "created": "2026-11-29T09:27:22Z", "tree_sitter": true, "thresholds": {"max_file_lines": 500, "max_function_lines": 3, "max_class_methods": 20, "warn_file_lines": null, "warn_function_lines": null}, "files": {
+  "src/a.py": "f683a06fdf261c6b"
+}, "findings": [
+  {"file": "src/a.py", "type": "naming", "subject": "function name 'do_thing' does not follow the naming convention", "severity": "warning"},
+  {"file": "src/a.py", "type": "size", "subject": "function 'do_thing'", "measure": 5, "severity": "warning"},
+  {"file": "src/a.py", "type": "test_presence", "subject": "test file", "severity": "info"}
+]}

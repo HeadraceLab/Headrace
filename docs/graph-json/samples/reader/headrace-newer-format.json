@@ -1,0 +1,80 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "generator": "headrace",
+    "version": "<version>",
+    "format": 2
+  },
+  "nodes": [
+    {
+      "id": "a.rs",
+      "label": "a.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "a.rs",
+      "community": 0,
+      "norm_label": "a.rs"
+    },
+    {
+      "id": "b.rs",
+      "label": "b.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "b.rs",
+      "community": 0,
+      "norm_label": "b.rs"
+    },
+    {
+      "id": "c.rs",
+      "label": "c.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "c.rs",
+      "community": 0,
+      "norm_label": "c.rs"
+    }
+  ],
+  "links": [
+    {
+      "source": "a.rs",
+      "target": "b.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "a.rs"
+    },
+    {
+      "source": "b.rs",
+      "target": "a.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "b.rs",
+      "cycles": {
+        "skip": "edge",
+        "rule": "rust_ancestor"
+      }
+    },
+    {
+      "source": "b.rs",
+      "target": "c.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "b.rs"
+    },
+    {
+      "source": "c.rs",
+      "target": "b.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "c.rs"
+    }
+  ]
+}

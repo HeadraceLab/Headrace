@@ -1,0 +1,112 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "generator": "headrace",
+    "version": "<version>",
+    "format": 1
+  },
+  "nodes": [
+    {
+      "id": "pkg/__init__.py",
+      "label": "pkg/__init__.py",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "pkg/__init__.py",
+      "community": 0,
+      "norm_label": "pkg/__init__.py"
+    },
+    {
+      "id": "pkg/models.py",
+      "label": "pkg/models.py",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "pkg/models.py",
+      "community": 0,
+      "norm_label": "pkg/models.py"
+    },
+    {
+      "id": "pkg/service.py",
+      "label": "pkg/service.py",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "pkg/service.py",
+      "community": 0,
+      "norm_label": "pkg/service.py"
+    },
+    {
+      "id": "pkg/models.py::make_user",
+      "label": "make_user",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "pkg/models.py",
+      "community": 0,
+      "norm_label": "make_user"
+    },
+    {
+      "id": "pkg/service.py::run",
+      "label": "run",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "pkg/service.py",
+      "community": 0,
+      "norm_label": "run"
+    },
+    {
+      "id": "pkg/service.py::stop",
+      "label": "stop",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "pkg/service.py",
+      "community": 0,
+      "norm_label": "stop"
+    }
+  ],
+  "links": [
+    {
+      "source": "pkg/models.py",
+      "target": "pkg/models.py::make_user",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "pkg/models.py"
+    },
+    {
+      "source": "pkg/service.py",
+      "target": "pkg/service.py::run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "pkg/service.py"
+    },
+    {
+      "source": "pkg/service.py",
+      "target": "pkg/service.py::stop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "pkg/service.py"
+    },
+    {
+      "source": "pkg/service.py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "pkg/service.py"
+    },
+    {
+      "source": "pkg/service.py",
+      "target": "pkg/models.py",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "pkg/service.py"
+    }
+  ]
+}

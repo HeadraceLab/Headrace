@@ -1,0 +1,17 @@
+Behaviour: enforcement off does not apply to a file no check ran for (enforcement off x threshold 0)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant (class C), the lead's ruling on the guards review
+
+diff --git a/src/headrace/enforcement.py b/src/headrace/enforcement.py
+index 3c567ea2..99e3ff11 100644
+--- a/src/headrace/enforcement.py
++++ b/src/headrace/enforcement.py
+@@ -255,7 +255,7 @@ class EnforcementLayer(_EnforcementPolicy, _EnforcementStatus):
+         block = self._block_reason(result, pre_write_rules)
+         if block is not None:
+             rule_name, reason = block
+-            if not getattr(self, "enabled", True):
++            if not getattr(self, "enabled", True) and not _not_checked(result):
+                 self._emit("on_warn", {"file": file_path, "risk_score": result.risk_score, "rule": rule_name})
+                 return True, f"enforcement layer disabled (enforcement.enabled is false), not blocking: {reason}", "warned"
+             self._emit("on_block", {"file": file_path, "risk_score": result.risk_score, "rule": rule_name, "violations": violations})

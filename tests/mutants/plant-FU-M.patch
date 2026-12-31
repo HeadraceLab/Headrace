@@ -1,0 +1,13 @@
+Behaviour: the Markdown listing of check <dir> names a refused file without (not checked) (FU M)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant of the guards review (class B)
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: src/headrace/cli_check_output.py:225); the items are now built as (file, item) pairs
+
+diff --git a/src/headrace/cli_check_output.py b/src/headrace/cli_check_output.py
+--- a/src/headrace/cli_check_output.py
++++ b/src/headrace/cli_check_output.py
+@@ -237,3 +237,3 @@ def _blocked_items(blocked, folded) -> list:
+     from headrace.cli_rules_fold import items
+-    named = [(r.file, f"{not_checked_marked(_md_cell(r.file), r)} ({r.risk_score}/100)") for r in blocked]
++    named = [(r.file, f"{_md_cell(r.file)} ({r.risk_score}/100)") for r in blocked]
+     return items(folded, named) if folded else [item for _, item in named]

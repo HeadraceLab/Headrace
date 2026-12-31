@@ -1,0 +1,13 @@
+Behaviour: report counts one file more than check among the files that do not pass (RU L1; class A)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: second look, r-4 (class A)
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: src/headrace/cli_report.py:388); the same lines, moved (as guards-mutants r-4 this morning)
+
+diff --git a/src/headrace/cli_report.py b/src/headrace/cli_report.py
+--- a/src/headrace/cli_report.py
++++ b/src/headrace/cli_report.py
+@@ -368,3 +368,3 @@ def _verdict_text(file_results, path: Optional[str] = None, reason: str = "", si
+         listing = folded_listing(folded, marked) if folded else _listing(name for _, name in marked)  # (the fold)
+-        parts.append(f"{_files_not_passing(verdict['failed_files'])}: {listing}")
++        parts.append(f"{_files_not_passing(verdict['failed_files'] + 1)}: {listing}")
+     if verdict["projects"]:

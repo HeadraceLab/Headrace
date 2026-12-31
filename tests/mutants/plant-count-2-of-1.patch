@@ -1,0 +1,18 @@
+Behaviour: the denominator of "N of M checked files" counts every source file (the old "2 of 1")
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant of the guards review (class A)
+Note: re-ported by plural-helper round 2 (2026-12-03): the line now gives the noun of two words its plural
+
+diff --git a/src/headrace/core_directory.py b/src/headrace/core_directory.py
+index c183b61b..f6ccdd4e 100644
+--- a/src/headrace/core_directory.py
++++ b/src/headrace/core_directory.py
+@@ -155,7 +155,7 @@ def _files_verdict(name: str, reason: str, sources: List, checked: List, result,
+                  else "⚠️ medium risk" if result.risk_level == "medium" else "✅ low risk")
+         verdict = f"{label} (max {risk}/100): {sentence}"
+     elif not go_ahead:
+-        files = (count_noun(len(checked), "checked file", plural="checked files") if unchecked
++        files = (count_noun(len(sources), "checked file", plural="checked files") if unchecked
+                  else count_noun(len(sources), "file"))
+         verdict = f"❌ high risk (max {risk}/100): {failed} of {files} {verb_for(failed, 'does')} not pass{apart}"
+     else:

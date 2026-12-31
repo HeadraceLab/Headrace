@@ -1,0 +1,136 @@
+{
+  "description": "What a reader of graph.json must report for each file of this directory: the number of nodes and of links, the cycles over the imports and imports_from links (one per strongly connected group of nodes, the shortest cycle through its smallest node id, starting at that id; a link whose cycles mark is honoured is left out), and whether a format note is due. A reader of format 1 honours the marks only in a file whose graph.generator is headrace and whose graph.format is absent or a whole number from 1 to 1.",
+  "reader_format": 1,
+  "files": [
+    {
+      "file": "headrace-format-1.json",
+      "about": "An export of Headrace in format 1: the cycle mark on b.rs -> a.rs is honoured.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "b.rs",
+          "c.rs"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "headrace-no-format.json",
+      "about": "An export of Headrace written before the format number: read as format 1, the mark is honoured.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "b.rs",
+          "c.rs"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "unknown-attributes.json",
+      "about": "Format 1 with attributes the reader does not know on the graph, every node and every link: they are ignored.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "b.rs",
+          "c.rs"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "headrace-newer-format.json",
+      "about": "Headrace's generator with a format above the reader's: read as a file of another tool (every link counts) and a format note is due.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "a.rs",
+          "b.rs"
+        ]
+      ],
+      "format_note": true
+    },
+    {
+      "file": "headrace-format-not-a-number.json",
+      "about": "Headrace's generator with a format that is no positive whole number: read as a file of another tool and a format note is due.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "a.rs",
+          "b.rs"
+        ]
+      ],
+      "format_note": true
+    },
+    {
+      "file": "other-tool-with-marks.json",
+      "about": "Another tool's file that carries a format and cycles marks: every link counts and no format note is due.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "a.rs",
+          "b.rs"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "edges-key.json",
+      "about": "Another tool's file with the edge list under edges instead of links; the calls link is no dependency.",
+      "nodes": 3,
+      "links": 3,
+      "cycles": [
+        [
+          "x.py",
+          "y.py"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "byte-order-mark.json",
+      "about": "Another tool's file that starts with a UTF-8 byte-order mark.",
+      "nodes": 3,
+      "links": 3,
+      "cycles": [
+        [
+          "x.py",
+          "y.py"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "non-finite-number.json",
+      "about": "Another tool's file with NaN, Infinity and -Infinity in community, weight and confidence_score: the defaults are used.",
+      "nodes": 3,
+      "links": 3,
+      "cycles": [
+        [
+          "x.py",
+          "y.py"
+        ]
+      ],
+      "format_note": false
+    },
+    {
+      "file": "type-for-relation.json",
+      "about": "Another tool's file that names the edge type in type instead of relation; links with neither count for no cycle.",
+      "nodes": 3,
+      "links": 4,
+      "cycles": [
+        [
+          "x.py",
+          "y.py"
+        ]
+      ],
+      "format_note": false
+    }
+  ]
+}

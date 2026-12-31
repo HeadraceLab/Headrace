@@ -1,0 +1,1032 @@
+{
+ "angular": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "feature",
+    "core"
+   ]
+  ],
+  "links": [
+   [
+    "src/app/core/api.service.ts",
+    "@app/feature/page"
+   ],
+   [
+    "src/app/core/api.service.ts",
+    "my-lib"
+   ],
+   [
+    "src/app/feature/page.ts",
+    "src/app/core/api.service"
+   ],
+   [
+    "src/main.ts",
+    "@angular/core"
+   ],
+   [
+    "src/main.ts",
+    "@app/core/api.service"
+   ],
+   [
+    "src/main.ts",
+    "@env/environment"
+   ]
+  ]
+ },
+ "angular_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "feature",
+    "core"
+   ]
+  ],
+  "links": [
+   [
+    "src/app/core/api.service.ts",
+    "@app/feature/page"
+   ],
+   [
+    "src/app/core/api.service.ts",
+    "my-lib"
+   ],
+   [
+    "src/app/feature/page.ts",
+    "src/app/core/api.service"
+   ],
+   [
+    "src/main.ts",
+    "@angular/core"
+   ],
+   [
+    "src/main.ts",
+    "@app/core/api.service"
+   ],
+   [
+    "src/main.ts",
+    "@env/environment"
+   ]
+  ]
+ },
+ "baseurl": {
+  "dependency_findings": [
+   [
+    "src/lib/db.js",
+    "dependency",
+    "error",
+    1,
+    "dependency from the 'lib' layer on the 'components' layer is forbidden (<src/components/Button.js>)"
+   ]
+  ],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [
+   [
+    "components",
+    "lib"
+   ]
+  ],
+  "layer_edges": [
+   [
+    "components",
+    "lib"
+   ],
+   [
+    "lib",
+    "components"
+   ],
+   [
+    "pages",
+    "components"
+   ]
+  ],
+  "links": [
+   [
+    "src/components/Button.js",
+    "lib/db"
+   ],
+   [
+    "src/lib/db.js",
+    "components/Button"
+   ],
+   [
+    "src/lib/db.js",
+    "react"
+   ],
+   [
+    "src/pages/home.js",
+    "components/Button"
+   ]
+  ]
+ },
+ "baseurl_undeclared": {
+  "dependency_findings": [
+   [
+    "src/lib/db.js",
+    "dependency",
+    "error",
+    1,
+    "dependency from the 'lib' layer on the 'components' layer is forbidden (<src/components/Button.js>)"
+   ]
+  ],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [
+   [
+    "components",
+    "lib"
+   ]
+  ],
+  "layer_edges": [
+   [
+    "components",
+    "lib"
+   ],
+   [
+    "lib",
+    "components"
+   ],
+   [
+    "pages",
+    "components"
+   ]
+  ],
+  "links": [
+   [
+    "src/components/Button.js",
+    "lib/db"
+   ],
+   [
+    "src/lib/db.js",
+    "components/Button"
+   ],
+   [
+    "src/lib/db.js",
+    "react"
+   ],
+   [
+    "src/pages/home.js",
+    "components/Button"
+   ]
+  ]
+ },
+ "extends": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "shared/util.ts",
+    "a/main.ts"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "shared",
+    "a"
+   ]
+  ],
+  "links": [
+   [
+    "a/main.ts",
+    "@base/util"
+   ],
+   [
+    "b/main.ts",
+    "@base/util"
+   ],
+   [
+    "b/main.ts",
+    "@over/x"
+   ],
+   [
+    "c/main.ts",
+    "@c/lib"
+   ],
+   [
+    "d/main.ts",
+    "@d/x"
+   ],
+   [
+    "e/main.ts",
+    "@e/y"
+   ],
+   [
+    "shared/util.ts",
+    "a/main.ts"
+   ]
+  ]
+ },
+ "extends_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "shared/util.ts",
+    "a/main.ts"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "shared",
+    "a"
+   ]
+  ],
+  "links": [
+   [
+    "a/main.ts",
+    "@base/util"
+   ],
+   [
+    "b/main.ts",
+    "@base/util"
+   ],
+   [
+    "b/main.ts",
+    "@over/x"
+   ],
+   [
+    "c/main.ts",
+    "@c/lib"
+   ],
+   [
+    "d/main.ts",
+    "@d/x"
+   ],
+   [
+    "e/main.ts",
+    "@e/y"
+   ],
+   [
+    "shared/util.ts",
+    "a/main.ts"
+   ]
+  ]
+ },
+ "imports": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "nested/main.js",
+    "#db"
+   ],
+   [
+    "own/main.js",
+    "#db"
+   ],
+   [
+    "src/app.js",
+    "#built"
+   ],
+   [
+    "src/app.js",
+    "#cfg"
+   ],
+   [
+    "src/app.js",
+    "#db"
+   ],
+   [
+    "src/app.js",
+    "#dep"
+   ],
+   [
+    "src/app.js",
+    "#internal/y"
+   ],
+   [
+    "src/app.js",
+    "#nothing"
+   ],
+   [
+    "src/internal/y.js",
+    "#db"
+   ],
+   [
+    "src/lib/db.js",
+    "#internal/y"
+   ]
+  ]
+ },
+ "imports_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "nested/main.js",
+    "#db"
+   ],
+   [
+    "own/main.js",
+    "#db"
+   ],
+   [
+    "src/app.js",
+    "#built"
+   ],
+   [
+    "src/app.js",
+    "#cfg"
+   ],
+   [
+    "src/app.js",
+    "#db"
+   ],
+   [
+    "src/app.js",
+    "#dep"
+   ],
+   [
+    "src/app.js",
+    "#internal/y"
+   ],
+   [
+    "src/app.js",
+    "#nothing"
+   ],
+   [
+    "src/internal/y.js",
+    "#db"
+   ],
+   [
+    "src/lib/db.js",
+    "#internal/y"
+   ]
+  ]
+ },
+ "matching": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "app/page.ts",
+    "@app/deep/x"
+   ],
+   [
+    "deep/x.ts",
+    "@app/page"
+   ],
+   [
+    "entry/main.ts",
+    "@app/config"
+   ],
+   [
+    "entry/main.ts",
+    "@app/missing"
+   ],
+   [
+    "entry/main.ts",
+    "@app/page"
+   ],
+   [
+    "entry/main.ts",
+    "@dir"
+   ],
+   [
+    "entry/main.ts",
+    "@js/thing"
+   ],
+   [
+    "entry/main.ts",
+    "@multi/a"
+   ],
+   [
+    "entry/main.ts",
+    "@multi/b"
+   ],
+   [
+    "entry/main.ts",
+    "@one"
+   ]
+  ]
+ },
+ "matching_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "app/page.ts",
+    "@app/deep/x"
+   ],
+   [
+    "deep/x.ts",
+    "@app/page"
+   ],
+   [
+    "entry/main.ts",
+    "@app/config"
+   ],
+   [
+    "entry/main.ts",
+    "@app/missing"
+   ],
+   [
+    "entry/main.ts",
+    "@app/page"
+   ],
+   [
+    "entry/main.ts",
+    "@dir"
+   ],
+   [
+    "entry/main.ts",
+    "@js/thing"
+   ],
+   [
+    "entry/main.ts",
+    "@multi/a"
+   ],
+   [
+    "entry/main.ts",
+    "@multi/b"
+   ],
+   [
+    "entry/main.ts",
+    "@one"
+   ]
+  ]
+ },
+ "nearer": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "both/main.ts",
+    "@/m"
+   ],
+   [
+    "jsonly/main.js",
+    "@/m"
+   ],
+   [
+    "src/lib.ts",
+    "@/main"
+   ],
+   [
+    "src/main.ts",
+    "@/lib"
+   ],
+   [
+    "sub/main.ts",
+    "@/lib"
+   ]
+  ]
+ },
+ "nearer_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "both/main.ts",
+    "@/m"
+   ],
+   [
+    "jsonly/main.js",
+    "@/m"
+   ],
+   [
+    "src/lib.ts",
+    "@/main"
+   ],
+   [
+    "src/main.ts",
+    "@/lib"
+   ],
+   [
+    "sub/main.ts",
+    "@/lib"
+   ]
+  ]
+ },
+ "next": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/app/page.tsx",
+    "@/components/Button"
+   ],
+   [
+    "src/app/page.tsx",
+    "@/lib/db"
+   ],
+   [
+    "src/components/Button.tsx",
+    "@/lib/db"
+   ],
+   [
+    "src/components/Button.tsx",
+    "react"
+   ],
+   [
+    "src/lib/db.ts",
+    "@/components/Button"
+   ],
+   [
+    "src/lib/db.ts",
+    "@/lib"
+   ]
+  ]
+ },
+ "next_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/app/page.tsx",
+    "@/components/Button"
+   ],
+   [
+    "src/app/page.tsx",
+    "@/lib/db"
+   ],
+   [
+    "src/components/Button.tsx",
+    "@/lib/db"
+   ],
+   [
+    "src/components/Button.tsx",
+    "react"
+   ],
+   [
+    "src/lib/db.ts",
+    "@/components/Button"
+   ],
+   [
+    "src/lib/db.ts",
+    "@/lib"
+   ]
+  ]
+ },
+ "nuxt": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "components/Cart.ts",
+    "~~/utils/price"
+   ],
+   [
+    "composables/useCart.ts",
+    "#imports"
+   ],
+   [
+    "composables/useCart.ts",
+    "~/utils/price"
+   ],
+   [
+    "utils/price.ts",
+    "@/composables/useCart"
+   ]
+  ]
+ },
+ "nuxt_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "components/Cart.ts",
+    "~~/utils/price"
+   ],
+   [
+    "composables/useCart.ts",
+    "#imports"
+   ],
+   [
+    "composables/useCart.ts",
+    "~/utils/price"
+   ],
+   [
+    "utils/price.ts",
+    "@/composables/useCart"
+   ]
+  ]
+ },
+ "nx": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "apps/shop/src/main.ts",
+    "@org/ui"
+   ],
+   [
+    "libs/data/src/index.ts",
+    "@org/ui"
+   ],
+   [
+    "libs/data/src/index.ts",
+    "rxjs"
+   ],
+   [
+    "libs/ui/src/index.ts",
+    "@org/data"
+   ]
+  ]
+ },
+ "nx_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "apps/shop/src/main.ts",
+    "@org/ui"
+   ],
+   [
+    "libs/data/src/index.ts",
+    "@org/ui"
+   ],
+   [
+    "libs/data/src/index.ts",
+    "rxjs"
+   ],
+   [
+    "libs/ui/src/index.ts",
+    "@org/data"
+   ]
+  ]
+ },
+ "order": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "app/main.ts",
+    "packages/ghost/g.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/index.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/only-ws.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/x.ts"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "app",
+    "ws"
+   ]
+  ],
+  "links": [
+   [
+    "app/main.ts",
+    "packages/ghost/g.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/index.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/only-ws.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/x.ts"
+   ],
+   [
+    "app/main.ts",
+    "shared/only-top"
+   ]
+  ]
+ },
+ "order_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "app/main.ts",
+    "packages/ghost/g.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/index.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/only-ws.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/x.ts"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "app",
+    "ws"
+   ]
+  ],
+  "links": [
+   [
+    "app/main.ts",
+    "packages/ghost/g.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/index.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/only-ws.ts"
+   ],
+   [
+    "app/main.ts",
+    "packages/shared/x.ts"
+   ],
+   [
+    "app/main.ts",
+    "shared/only-top"
+   ]
+  ]
+ },
+ "syntax": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/main.ts",
+    "@s/util"
+   ],
+   [
+    "src/util.ts",
+    "@s/main"
+   ],
+   [
+    "src/util.ts",
+    "react"
+   ]
+  ]
+ },
+ "syntax_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/main.ts",
+    "@s/util"
+   ],
+   [
+    "src/util.ts",
+    "@s/main"
+   ],
+   [
+    "src/util.ts",
+    "react"
+   ]
+  ]
+ },
+ "vitejs": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/api/client.js",
+    "~/components/Button.jsx"
+   ],
+   [
+    "src/components/Button.jsx",
+    "@/api/client"
+   ],
+   [
+    "src/components/Button.jsx",
+    "react"
+   ],
+   [
+    "src/main.js",
+    "@/api/client"
+   ]
+  ]
+ },
+ "vitejs_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/api/client.js",
+    "~/components/Button.jsx"
+   ],
+   [
+    "src/components/Button.jsx",
+    "@/api/client"
+   ],
+   [
+    "src/components/Button.jsx",
+    "react"
+   ],
+   [
+    "src/main.js",
+    "@/api/client"
+   ]
+  ]
+ },
+ "viteonly": {
+  "dependency_findings": [
+   [
+    "src/main.js",
+    "dependency",
+    "error",
+    2,
+    "dependency from the 'main' layer on the 'api' layer is forbidden (<src/api/client.js>)"
+   ]
+  ],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "src/main.js",
+    "src/api/client.js"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "main",
+    "api"
+   ]
+  ],
+  "links": [
+   [
+    "src/main.js",
+    "@/api/client"
+   ],
+   [
+    "src/main.js",
+    "src/api/client.js"
+   ]
+  ]
+ },
+ "viteonly_undeclared": {
+  "dependency_findings": [
+   [
+    "src/main.js",
+    "dependency",
+    "error",
+    2,
+    "dependency from the 'main' layer on the 'api' layer is forbidden (<src/api/client.js>)"
+   ]
+  ],
+  "file_cycles": [],
+  "file_edges": [
+   [
+    "src/main.js",
+    "src/api/client.js"
+   ]
+  ],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "main",
+    "api"
+   ]
+  ],
+  "links": [
+   [
+    "src/main.js",
+    "@/api/client"
+   ],
+   [
+    "src/main.js",
+    "src/api/client.js"
+   ]
+  ]
+ },
+ "vue": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/main.ts",
+    "@/router"
+   ],
+   [
+    "src/main.ts",
+    "vue"
+   ],
+   [
+    "src/router/index.ts",
+    "@/stores/counter"
+   ],
+   [
+    "src/stores/counter.ts",
+    "@/router/index"
+   ],
+   [
+    "src/stores/counter.ts",
+    "pinia"
+   ],
+   [
+    "vite.config.ts",
+    "node:url"
+   ],
+   [
+    "vite.config.ts",
+    "vite"
+   ]
+  ]
+ },
+ "vue_undeclared": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "src/main.ts",
+    "@/router"
+   ],
+   [
+    "src/main.ts",
+    "vue"
+   ],
+   [
+    "src/router/index.ts",
+    "@/stores/counter"
+   ],
+   [
+    "src/stores/counter.ts",
+    "@/router/index"
+   ],
+   [
+    "src/stores/counter.ts",
+    "pinia"
+   ],
+   [
+    "vite.config.ts",
+    "node:url"
+   ],
+   [
+    "vite.config.ts",
+    "vite"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+Behaviour: the text of check <dir> counts one file more than it lists (assertion 2, one count)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/cli_check_output.py b/src/headrace/cli_check_output.py
+index cc6858b8..d5af16cd 100644
+--- a/src/headrace/cli_check_output.py
++++ b/src/headrace/cli_check_output.py
+@@ -326,7 +326,7 @@ def _output_text(result, violations, file_results=None, summary=None):
+             print(visible(line))
+     blocked, folded = _blocked_files(file_results, summary), _folded(file_results, summary)
+     if blocked:
+-        print(visible(f"Files that do not pass ({len(blocked)}): {_blocked_listing(blocked, folded)}"))
++        print(visible(f"Files that do not pass ({len(blocked) + 1}): {_blocked_listing(blocked, folded)}"))
+     for line in (summary or {}).get("text") or ():
+         print(visible(line))
+     if violations:

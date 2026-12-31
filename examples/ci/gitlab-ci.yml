@@ -1,0 +1,43 @@
+# Headrace in GitLab CI: in a merge request pipeline, and in a branch pipeline, check the files that differ from the
+# base of the change (a merge request: the merge base with its target branch; a branch: the commit before the push),
+# keep the SARIF log as an artifact, and fail the job when a file does not pass. When no base can be found (a new
+# branch, a force push whose old commit is gone), the whole tree is checked: the changed files are then unknown, and
+# checking all of them misses none. The SARIF run never decides the job; the log run does.
+#
+# To adapt (see "Continuous integration" in docs/GUIDE.md of Headrace):
+# - HEADRACE_REPOSITORY: the address of the Headrace repository your team installs from, set as a CI/CD variable;
+# - the image (any Python 3.10 or later with git), and the rules that start the job (a branch that has an open
+#   merge request runs in the merge request pipeline only; tags never).
+#
+# Copy the job into the project's .gitlab-ci.yml.
+headrace:
+  image: python:3.12
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+  variables:
+    GIT_DEPTH: "0"  # the history, so that the base of the change is there
+  script:
+    - git clone "$HEADRACE_REPOSITORY" /tmp/headrace
+    - cd /tmp/headrace
+    - python3 -m pip install .
+    - cd "$CI_PROJECT_DIR"
+    # The base: the merge request's merge base, else the commit before the push when the clone holds it; empty when
+    # there is none, and the whole tree is checked
+    - |
+      BASE="$CI_MERGE_REQUEST_DIFF_BASE_SHA"
+      if [ -z "$BASE" ]; then BASE="$CI_COMMIT_BEFORE_SHA"; fi
+      if ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then BASE=""; fi
+      if [ -n "$BASE" ]; then
+        headrace check . --base "$BASE" --format sarif > headrace.sarif || true
+        headrace check . --base "$BASE" --plain
+      else
+        headrace check . --format sarif > headrace.sarif || true
+        headrace check . --plain
+      fi
+  artifacts:
+    when: always
+    paths:
+      - headrace.sarif

@@ -1,0 +1,7 @@
+include .pre-commit-hooks.yaml
+# The examples, for tests/test_examples.py and tests/test_example_usage.py in an unpacked source distribution; the
+# caches a check leaves in an example are not part of it
+graft examples
+prune examples/*/project/.headrace/cache
+global-exclude __pycache__/* *.py[cod]
+graft schemas

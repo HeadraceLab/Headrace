@@ -1,0 +1,17 @@
+Behaviour: a refusal at threshold 0 of a file no check ran for does not say that the file was not checked (assertion 3)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/enforcement.py b/src/headrace/enforcement.py
+index 3c567ea2..8b56a430 100644
+--- a/src/headrace/enforcement.py
++++ b/src/headrace/enforcement.py
+@@ -120,7 +120,7 @@ def _not_checked(result) -> bool:
+ def _said(result, message: str) -> str:
+     """message, ending with _NOT_CHECKED_SAID when no check ran for the file of result, and with the words of a
+     second opinion that decides the verdict (core_second_opinion.decides_words; the designer's answer 40)"""
+-    said = message + _NOT_CHECKED_SAID if _not_checked(result) else message
++    said = message
+     said = said if decides_words(result) and decides_words(result) in said else said + decides_words(result)
+     return said if absent_words(result) in said else said + absent_words(result)
+ 

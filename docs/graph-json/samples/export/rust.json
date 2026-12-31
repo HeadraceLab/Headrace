@@ -1,0 +1,174 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "generator": "headrace",
+    "version": "<version>",
+    "format": 1
+  },
+  "nodes": [
+    {
+      "id": "src/a.rs",
+      "label": "src/a.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/a.rs",
+      "community": 0,
+      "norm_label": "src/a.rs"
+    },
+    {
+      "id": "src/b.rs",
+      "label": "src/b.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/b.rs",
+      "community": 0,
+      "norm_label": "src/b.rs"
+    },
+    {
+      "id": "src/drift.rs",
+      "label": "src/drift.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/drift.rs",
+      "community": 0,
+      "norm_label": "src/drift.rs"
+    },
+    {
+      "id": "src/drift/cochange.rs",
+      "label": "src/drift/cochange.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/drift/cochange.rs",
+      "community": 0,
+      "norm_label": "src/drift/cochange.rs"
+    },
+    {
+      "id": "src/lib.rs",
+      "label": "src/lib.rs",
+      "file_type": "code",
+      "kind": "file",
+      "source_file": "src/lib.rs",
+      "community": 0,
+      "norm_label": "src/lib.rs"
+    },
+    {
+      "id": "src/a.rs::y",
+      "label": "y",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "src/a.rs",
+      "community": 0,
+      "norm_label": "y"
+    },
+    {
+      "id": "src/b.rs::x",
+      "label": "x",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "src/b.rs",
+      "community": 0,
+      "norm_label": "x"
+    },
+    {
+      "id": "src/drift.rs::slope",
+      "label": "slope",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "src/drift.rs",
+      "community": 0,
+      "norm_label": "slope"
+    },
+    {
+      "id": "src/drift/cochange.rs::finish",
+      "label": "finish",
+      "file_type": "code",
+      "kind": "function",
+      "source_file": "src/drift/cochange.rs",
+      "community": 0,
+      "norm_label": "finish"
+    }
+  ],
+  "links": [
+    {
+      "source": "src/a.rs",
+      "target": "src/a.rs::y",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "src/a.rs"
+    },
+    {
+      "source": "src/b.rs",
+      "target": "src/b.rs::x",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "src/b.rs"
+    },
+    {
+      "source": "src/drift.rs",
+      "target": "src/drift.rs::slope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "src/drift.rs"
+    },
+    {
+      "source": "src/drift/cochange.rs",
+      "target": "src/drift/cochange.rs::finish",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "weight": 1.0,
+      "source_file": "src/drift/cochange.rs"
+    },
+    {
+      "source": "src/a.rs",
+      "target": "src/b.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/a.rs"
+    },
+    {
+      "source": "src/b.rs",
+      "target": "src/a.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/b.rs",
+      "cycles": {
+        "skip": "edge",
+        "rule": "rust_test_only"
+      }
+    },
+    {
+      "source": "src/drift.rs",
+      "target": "src/drift/cochange.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/drift.rs"
+    },
+    {
+      "source": "src/drift/cochange.rs",
+      "target": "src/drift.rs",
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "weight": 1.0,
+      "source_file": "src/drift/cochange.rs",
+      "cycles": {
+        "skip": "edge",
+        "rule": "rust_ancestor"
+      }
+    }
+  ]
+}

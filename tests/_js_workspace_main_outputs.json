@@ -1,0 +1,537 @@
+{
+ "both_forms": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "libs/b/index.js",
+    "a"
+   ],
+   [
+    "packages/a/index.js",
+    "lib-b"
+   ]
+  ]
+ },
+ "conditions": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/user/index.ts",
+    "c-browser"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-declaration"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-declaration-string"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-default"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-development"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-import"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-module-sync"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-nested"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-node"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-node-addons"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-react-server"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-require"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-types"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-under-skipped"
+   ],
+   [
+    "packages/user/index.ts",
+    "c-worker"
+   ]
+  ]
+ },
+ "corners": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/use/index.ts",
+    "arr"
+   ],
+   [
+    "packages/use/index.ts",
+    "dot"
+   ],
+   [
+    "packages/use/index.ts",
+    "dotslash"
+   ],
+   [
+    "packages/use/index.ts",
+    "dts"
+   ],
+   [
+    "packages/use/index.ts",
+    "events"
+   ],
+   [
+    "packages/use/index.ts",
+    "events/extra"
+   ]
+  ]
+ },
+ "entry_forms": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/str/source/main.js",
+    "user"
+   ],
+   [
+    "packages/user/helper.ts",
+    "user"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/client"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/feat/alpha"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/hidden"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/internal/open"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/internal/secret"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/nothing"
+   ],
+   [
+    "packages/user/index.ts",
+    "@s/map/server"
+   ],
+   [
+    "packages/user/index.ts",
+    "built"
+   ],
+   [
+    "packages/user/index.ts",
+    "declared"
+   ],
+   [
+    "packages/user/index.ts",
+    "declfirst"
+   ],
+   [
+    "packages/user/index.ts",
+    "empty"
+   ],
+   [
+    "packages/user/index.ts",
+    "escape"
+   ],
+   [
+    "packages/user/index.ts",
+    "mm"
+   ],
+   [
+    "packages/user/index.ts",
+    "noname"
+   ],
+   [
+    "packages/user/index.ts",
+    "onlymain"
+   ],
+   [
+    "packages/user/index.ts",
+    "pat/a/b/c"
+   ],
+   [
+    "packages/user/index.ts",
+    "pat/a/b/y"
+   ],
+   [
+    "packages/user/index.ts",
+    "pat/a/x"
+   ],
+   [
+    "packages/user/index.ts",
+    "plain"
+   ],
+   [
+    "packages/user/index.ts",
+    "plain/sub"
+   ],
+   [
+    "packages/user/index.ts",
+    "str"
+   ],
+   [
+    "packages/user/index.ts",
+    "tsjs"
+   ],
+   [
+    "packages/user/index.ts",
+    "user/helper"
+   ]
+  ]
+ },
+ "lerna_form": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "modules/one/index.js",
+    "two"
+   ],
+   [
+    "modules/two/lib/two.js",
+    "one"
+   ]
+  ]
+ },
+ "list_form": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "apps/web/src/main.ts",
+    "@acme/ui"
+   ],
+   [
+    "apps/web/src/main.ts",
+    "lodash"
+   ],
+   [
+    "apps/web/src/main.ts",
+    "shared-utils"
+   ],
+   [
+    "packages/react/index.js",
+    "shared"
+   ],
+   [
+    "packages/react/index.js",
+    "shared/ReactSymbols"
+   ],
+   [
+    "packages/shared/index.js",
+    "react"
+   ]
+  ]
+ },
+ "mapping_form": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/a/index.js",
+    "b"
+   ],
+   [
+    "packages/a/index.js",
+    "cli"
+   ],
+   [
+    "packages/a/index.js",
+    "group-c"
+   ],
+   [
+    "packages/a/index.js",
+    "kit-one"
+   ],
+   [
+    "packages/a/index.js",
+    "kit-ten"
+   ],
+   [
+    "packages/a/index.js",
+    "old"
+   ],
+   [
+    "packages/group/c/index.js",
+    "a"
+   ]
+  ]
+ },
+ "no_workspace": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "front/pkgs/a/index.js",
+    "b"
+   ],
+   [
+    "tools/gen.js",
+    "a"
+   ],
+   [
+    "tools/gen.js",
+    "b"
+   ]
+  ]
+ },
+ "pnpm_form": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages-private/dts/src/index.ts",
+    "@v/compat"
+   ],
+   [
+    "packages-private/dts/src/index.ts",
+    "@v/compat-pkg"
+   ],
+   [
+    "packages-private/dts/src/index.ts",
+    "skipped"
+   ],
+   [
+    "packages/compat/src/index.ts",
+    "@v/runtime"
+   ],
+   [
+    "packages/compat/src/index.ts",
+    "@v/shared/src/index"
+   ],
+   [
+    "packages/runtime/src/index.ts",
+    "@v/shared"
+   ],
+   [
+    "packages/shared/src/index.ts",
+    "@v/dts"
+   ]
+  ]
+ },
+ "react_shape": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/react/src/ReactLazy.js",
+    "shared/ReactLazy"
+   ],
+   [
+    "packages/shared/ReactLazy.js",
+    "react"
+   ],
+   [
+    "packages/shared/ReactLazy.js",
+    "react-dom/server"
+   ],
+   [
+    "packages/shared/ReactLazy.js",
+    "react/jsx-runtime"
+   ],
+   [
+    "packages/shared/ReactLazy.js",
+    "react/src/ReactLazy"
+   ]
+  ]
+ },
+ "top_level_name": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [
+   [
+    "react",
+    "top"
+   ]
+  ],
+  "links": [
+   [
+    "packages/react/index.js",
+    "shared"
+   ],
+   [
+    "packages/react/index.js",
+    "shared/extra"
+   ]
+  ]
+ },
+ "type_only": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/model/src/index.ts",
+    "@t/view"
+   ],
+   [
+    "packages/view/src/index.ts",
+    "@t/model/values"
+   ]
+  ]
+ },
+ "vue_shape": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "packages/app/src/index.ts",
+    "@v/stub"
+   ],
+   [
+    "packages/app/src/index.ts",
+    "vue"
+   ],
+   [
+    "packages/app/src/index.ts",
+    "vue/jsx"
+   ],
+   [
+    "packages/app/src/index.ts",
+    "vue/server-renderer"
+   ],
+   [
+    "packages/vue/src/index.ts",
+    "@v/app"
+   ]
+  ]
+ },
+ "workspaces": {
+  "dependency_findings": [],
+  "file_cycles": [],
+  "file_edges": [],
+  "layer_cycles": [],
+  "layer_edges": [],
+  "links": [
+   [
+    "compiler/packages/core/src/index.ts",
+    "app"
+   ],
+   [
+    "compiler/packages/core/src/index.ts",
+    "utils"
+   ],
+   [
+    "compiler/scripts/run.js",
+    "compiler-root"
+   ],
+   [
+    "compiler/scripts/run.js",
+    "core"
+   ],
+   [
+    "compiler/scripts/run.js",
+    "utils"
+   ],
+   [
+    "packages/app/index.js",
+    "plugin-a"
+   ],
+   [
+    "packages/app/index.js",
+    "twice"
+   ],
+   [
+    "packages/app/index.js",
+    "utils"
+   ],
+   [
+    "packages/app/plugins/a/index.js",
+    "app"
+   ],
+   [
+    "packages/app/plugins/a/index.js",
+    "utils"
+   ],
+   [
+    "scripts/build.js",
+    "core"
+   ],
+   [
+    "scripts/build.js",
+    "outer"
+   ],
+   [
+    "scripts/build.js",
+    "utils"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,706 @@
+{
+ "no tree-sitter": {
+  "directories": {
+   "javascript": {
+    "directory": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (max 0/100): all 3 files pass; 0 errors, 0 warnings, 0 info"
+    },
+    "file": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "swift": {
+    "directory": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (max 0/100): all 3 checked files pass; 1 file not checked (package manifest 1); 0 errors, 0 warnings, 0 info"
+    },
+    "file": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   }
+  },
+  "samples": {
+   "cpp": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "csharp": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "go": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "java": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "javascript": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "kotlin": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "php": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "python": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 3 info"
+   },
+   "r": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 9 warnings, 2 info"
+   },
+   "rust": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "swift": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   },
+   "typescript": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 85,
+    "summary": "❌ high risk (85/100, error-level violations exist, does not pass): 1 error, 5 warnings, 1 info"
+   }
+  },
+  "shapes": {
+   "cpp": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method outside its class": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    }
+   },
+   "csharp": {
+    "constructor": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "local function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "go": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "java": {
+    "constructor": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "javascript": {
+    "arrow function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "class method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    }
+   },
+   "kotlin": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "php": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "python": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 15,
+     "summary": "✅ low risk (15/100): 0 errors, 1 warning, 1 info"
+    }
+   },
+   "r": {
+    "R6 member": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    }
+   },
+   "rust": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "swift": {
+    "computed property": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "initializer": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "operator function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "typescript": {
+    "arrow function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "class method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    }
+   }
+  }
+ },
+ "tree-sitter": {
+  "directories": {
+   "javascript": {
+    "directory": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (max 0/100): all 3 files pass; 0 errors, 0 warnings, 0 info"
+    },
+    "file": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "swift": {
+    "directory": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (max 0/100): all 3 checked files pass; 1 file not checked (package manifest 1); 0 errors, 0 warnings, 0 info"
+    },
+    "file": {
+     "exit": 0,
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   }
+  },
+  "samples": {
+   "cpp": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "csharp": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "go": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 7 warnings, 2 info"
+   },
+   "java": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "javascript": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "kotlin": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "php": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "python": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 3 info"
+   },
+   "r": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 9 warnings, 2 info"
+   },
+   "rust": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 7 warnings, 2 info"
+   },
+   "swift": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   },
+   "typescript": {
+    "go_ahead": false,
+    "risk_level": "high",
+    "risk_score": 100,
+    "summary": "❌ high risk (100/100, error-level violations exist, does not pass): 1 error, 8 warnings, 2 info"
+   }
+  },
+  "shapes": {
+   "cpp": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 1 info"
+    },
+    "method outside its class": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 1 info"
+    }
+   },
+   "csharp": {
+    "constructor": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "local function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 1 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    }
+   },
+   "go": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    }
+   },
+   "java": {
+    "constructor": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    }
+   },
+   "javascript": {
+    "arrow function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    },
+    "class method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    }
+   },
+   "kotlin": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 15,
+     "summary": "✅ low risk (15/100): 0 errors, 1 warning, 2 info"
+    }
+   },
+   "php": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 1 info"
+    }
+   },
+   "python": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 15,
+     "summary": "✅ low risk (15/100): 0 errors, 1 warning, 1 info"
+    }
+   },
+   "r": {
+    "R6 member": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    }
+   },
+   "rust": {
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "nested function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 1 info"
+    }
+   },
+   "swift": {
+    "computed property": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "initializer": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 0 info"
+    },
+    "method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 10,
+     "summary": "✅ low risk (10/100): 0 errors, 1 warning, 1 info"
+    },
+    "operator function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    }
+   },
+   "typescript": {
+    "arrow function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    },
+    "class method": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 0,
+     "summary": "✅ low risk (0/100): 0 errors, 0 warnings, 0 info"
+    },
+    "function": {
+     "go_ahead": true,
+     "risk_level": "low",
+     "risk_score": 20,
+     "summary": "✅ low risk (20/100): 0 errors, 2 warnings, 0 info"
+    }
+   }
+  }
+ }
+}

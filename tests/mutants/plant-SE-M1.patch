@@ -1,0 +1,17 @@
+Behaviour: report counts the files not checked among the checked ones (SE M1)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant of the guards review (class A)
+
+diff --git a/src/headrace/cli_report.py b/src/headrace/cli_report.py
+index c376fa49..46c0cf5d 100644
+--- a/src/headrace/cli_report.py
++++ b/src/headrace/cli_report.py
+@@ -372,7 +372,7 @@ def _verdict_text(file_results, path: Optional[str] = None, reason: str = "", si
+     verdict = _report_verdict(file_results)
+     sources = [r for r in file_results if not r.get("project")]
+     counts = not_checked_counts(sources)
+-    checked, apart = len(sources) - counts["total"], not_checked_line(counts)
++    checked, apart = len(sources), not_checked_line(counts)
+     if path is not None and verdict["go_ahead"] and not checked and not verdict["projects"]:
+         if single and sources and sources[0].get("summary"):
+             return sources[0]["summary"]

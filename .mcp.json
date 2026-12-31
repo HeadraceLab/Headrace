@@ -1,0 +1,19 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/specification/main/schema/mcp.schema.json",
+  "mcpServers": {
+    "headrace": {
+      "command": "${HEADRACE_PYTHON:-python3}",
+      "args": [
+        "-W",
+        "ignore",
+        "-m",
+        "headrace.mcp_server"
+      ],
+      "env": {
+        "HEADRACE_PROJECT": "${CLAUDE_PROJECT_DIR:-.}",
+        "PYTHONPATH": "${CLAUDE_PROJECT_DIR:-.}/src"
+      },
+      "description": "Headrace: a code architecture checker that does not depend on Git history (27 tools). This entry is for developing Headrace in a source checkout and is started from the project root; set HEADRACE_PYTHON to an interpreter with pyyaml installed. For everyday use, install Headrace as in '1. Install' under 'Quick start' in the README (pipx, uv tool, or pip in a virtual environment) and configure the absolute path of the headrace-mcp command with HEADRACE_PROJECT set to the absolute path of the project."
+    }
+  }
+}

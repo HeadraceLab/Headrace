@@ -1,0 +1,17 @@
+Behaviour: check <file> exits 0 for a file no check ran for, whatever its verdict (assertion 1, one verdict)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/cli_commands.py b/src/headrace/cli_commands.py
+index 75bf478f..34e4dd1a 100644
+--- a/src/headrace/cli_commands.py
++++ b/src/headrace/cli_commands.py
+@@ -71,7 +71,7 @@ from headrace.cli_cycles import NO_COMMIT_NOTE, commit_findings, joined, note_no_c
+ 
+ def _exit_code(result) -> int:
+     """The exit code matches go_ahead (contract C4): 0 on go-ahead, otherwise 1"""
+-    return 0 if result.go_ahead else 1
++    return 0 if result.go_ahead or result.risk_level == "not_checked" else 1
+ 
+ 
+ def _resolve_target(path_arg: str):

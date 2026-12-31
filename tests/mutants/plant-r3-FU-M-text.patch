@@ -1,0 +1,13 @@
+Behaviour: the text listing of check <dir> names a refused file no check ran for without (not checked) (the sibling of FU M in the text output; class B, where else)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: second look, r-3 (class B)
+Rebuilt: 2026-12-04 on f65cd425 by tests-small (was: src/headrace/cli_check_output.py:224); the listing is now built from (file, listed_name) pairs (as guards-mutants r-3 this morning)
+
+diff --git a/src/headrace/cli_check_output.py b/src/headrace/cli_check_output.py
+--- a/src/headrace/cli_check_output.py
++++ b/src/headrace/cli_check_output.py
+@@ -230,3 +230,3 @@ def _blocked_listing(blocked, folded) -> str:
+     from headrace.cli_rules_fold import failing_words
+-    named = [(r.file, listed_name(r)) for r in blocked]  # "(not checked)" after one (A5)
++    named = [(r.file, r.file) for r in blocked]  # "(not checked)" after one (A5)
+     return failing_words(folded, named) if folded else _listing(name for _, name in named)

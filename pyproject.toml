@@ -1,0 +1,112 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "headrace"
+dynamic = ["version"]
+description = "A lightweight code architecture checker that does not depend on Git history, with a command line and an MCP server"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+authors = [{ name = "Headrace AB", email = "info@headrace.ai" }]
+keywords = ["architecture", "linter", "static-analysis", "mcp", "code-quality"]
+dependencies = ["pyyaml>=5.1"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/HeadraceLab/Headrace"
+Documentation = "https://github.com/HeadraceLab/Headrace/blob/v0.1.0/README.md"
+Changelog = "https://github.com/HeadraceLab/Headrace/blob/v0.1.0/docs/CHANGELOG.md"
+Repository = "https://github.com/HeadraceLab/Headrace"
+Issues = "https://github.com/HeadraceLab/Headrace/issues"
+
+[project.optional-dependencies]
+# Every package of the tree-sitter extra has a range: at least the version the test matrix's tree-sitter lane
+# installs, and below the next version where its interface (the grammar ABI or the Python API) may change: the next
+# minor version for a 0.x package, the next major version for a package at 1.0 or later
+# (tests/test_grammar_version_ranges.py holds the rule; scripts/test-matrix.sh installs the same list).
+# Three exceptions: `tree-sitter` itself spans two tested minor versions, from 0.25 to below 0.27;
+# `tree-sitter-swift` is held at its tested patch, 0.7.4, below 0.7.5: a newer version of that grammar (0.7.6) reads
+# some Swift sources otherwise than 0.7.4, with which every recorded reading and every Swift test of Headrace was
+# made. Until the readings are recorded anew with a newer grammar, an installation must not receive it unannounced.
+# And `tree-sitter-kotlin` is held at its tested patch, 1.1.0, below 1.1.1: version 1.2.0 of that grammar was
+# published on 2026-12-29, and every recorded reading and the comparison on the reference repositories were made with
+# 1.1.0. With 1.2.0 every test passed but the one that compares the installed version with the lower bound; the
+# reference repositories have not been compared under it, and until they are, an installation must not receive it
+# unannounced.
+tree-sitter = [
+    "tree-sitter>=0.25,<0.27",
+    "tree-sitter-javascript>=0.25.0,<0.26",
+    "tree-sitter-typescript>=0.23.2,<0.24",
+    "tree-sitter-rust>=0.24.2,<0.25",
+    "tree-sitter-go>=0.25.0,<0.26",
+    "tree-sitter-java>=0.23.5,<0.24",
+    "tree-sitter-kotlin>=1.1.0,<1.1.1",
+    "tree-sitter-cpp>=0.23.4,<0.24",
+    "tree-sitter-c-sharp>=0.24.0,<0.25",
+    "tree-sitter-php>=0.25.3,<0.26",
+    "tree-sitter-swift>=0.7.4,<0.7.5",
+]
+test = [
+    "pytest>=7",
+    "pytest-cov>=4",
+    "tomli>=1.1; python_version < '3.11'",
+    "setuptools>=77",
+]
+
+[project.scripts]
+headrace = "headrace.cli:main"
+headrace-mcp = "headrace.mcp_server:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "headrace._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# The type marker (PEP 561): the package ships its annotations. setuptools 69 and later ship py.typed on their own;
+# the declaration is kept for clarity
+headrace = ["py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+# The linter of the repository, required: `ruff check src tests scripts` finds nothing (docs/TESTING.md, "Lint and
+# type check"). 120 is the length the code is wrapped at; E501 is not selected (see the lint selection below).
+target-version = "py310"
+line-length = 120
+
+[tool.ruff.lint]
+# ruff's own default set: pyflakes (F) and the pycodestyle errors that no formatter decides, E4 (imports), E7
+# (statements) and E9 (syntax and I/O). Not selected: E501 (about 3,200 lines are longer than 120 characters, long
+# strings and comments among them) and the import order (I: the imports are not sorted one way).
+select = ["E4", "E7", "E9", "F"]
+
+[tool.mypy]
+# The type checker of the repository, reported and not required: `mypy src/headrace` at mypy's default strictness, its
+# count of errors recorded in docs/TESTING.md ("Lint and type check"). The tree-sitter packages are optional and
+# partly without type information.
+python_version = "3.10"
+files = ["src/headrace"]
+
+[[tool.mypy.overrides]]
+module = ["tree_sitter", "tree_sitter_*"]
+ignore_missing_imports = true

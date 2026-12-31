@@ -1,0 +1,9 @@
+Package: tally
+Title: Count Things in Baskets
+Version: 0.1.0
+Authors@R: person("Ada", "Example", role = c("aut", "cre"))
+Description: Count Things in Baskets, a small example package.
+License: MIT
+Encoding: UTF-8
+Suggests: testthat (>= 3.0.0), usethis, knitr, rmarkdown
+Config/testthat/edition: 3

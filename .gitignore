@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+**/.headrace/cache/
+.DS_Store
+
+# Graph files other programs write: the external graph.json, and its default of earlier versions (read until the next tag)
+**/.headrace/external-graph.json
+graphify-out/
+.ruff_cache/
+.mypy_cache/

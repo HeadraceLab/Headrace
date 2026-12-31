@@ -1,0 +1,17 @@
+Behaviour: a symbolic link to a file of the project gives the file a second entry in a directory check (tail-5 item 2; the shape linked)
+Tests: tests/test_state_grid_rows.py
+Row: row linked (reading 11), class A
+
+diff --git a/src/headrace/core_directory.py b/src/headrace/core_directory.py
+index 58a28200..f27186b8 100644
+--- a/src/headrace/core_directory.py
++++ b/src/headrace/core_directory.py
+@@ -75,7 +75,7 @@ def joined_results(guard, root: Path, directory: Path, paths: List[str], cycles=
+     checked, seen = [], set()
+     for done, path in enumerate(paths, 1):
+         result = outside_the_rules(guard.check_file(path))  # a file outside the scope fails no gate (H1)
+-        if result.file not in seen:  # a link is checked as the file it leads to: one file, one entry (tail-5 item 2)
++        if True:  # a link is checked as the file it leads to: one file, one entry (tail-5 item 2)
+             seen.add(result.file)
+             checked.append(result)
+         if progress is not None:

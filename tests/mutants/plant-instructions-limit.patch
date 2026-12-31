@@ -1,0 +1,17 @@
+Behaviour: the instructions show the function limit as the file limit (assertion 5, what is in effect)
+Tests: tests/test_state_grid.py
+Row: guard 1, the grid (systemic-guards-plan section 2)
+
+diff --git a/src/headrace/mcp_sections.py b/src/headrace/mcp_sections.py
+index f87f73cb..338eb04e 100644
+--- a/src/headrace/mcp_sections.py
++++ b/src/headrace/mcp_sections.py
+@@ -234,7 +234,7 @@ def size_sentence(thresholds: Dict) -> str:
+     def limit(key: str, unit: str, soft: str = "") -> str:
+         text = f"{_value(thresholds[key])} {unit}"
+         return f"{text} (soft threshold {_value(thresholds[soft])})" if thresholds.get(soft) is not None else text
+-    return (f"Size limits: {limit('max_file_lines', 'lines per file', 'warn_file_lines')}, "
++    return (f"Size limits: {limit('max_function_lines', 'lines per file', 'warn_file_lines')}, "
+             f"{limit('max_function_lines', 'lines per function', 'warn_function_lines')}, "
+             f"{limit('max_class_methods', 'methods per class')}.")
+ 

@@ -1,0 +1,13 @@
+Behaviour: a command stopped by a .headrace that cannot be searched says 'internal error (CannotTellPermission)' before the sentence that names the directory (tail-5 item 1; the state unsearchable)
+Tests: tests/test_state_grid_rows.py
+Row: row unsearchable (reading 12), class B
+Rebuilt: 2026-12-05 on d806832a by tests-small (was: unsearchable.py:395, `stated` without unsearchable_sentence; before that unsearchable.py:50): the row's one command that stops (trend) now raises unsearchable.CannotTellPermission, so the defect is `stated` not saying a CannotTell's own sentence; the row's one-sentence assertion refuses an internal error since this rebuild
+
+diff --git a/src/headrace/unsearchable.py b/src/headrace/unsearchable.py
+--- a/src/headrace/unsearchable.py
++++ b/src/headrace/unsearchable.py
+@@ -390,3 +390,3 @@ def stated(error: BaseException, base=None) -> Optional[str]:
+     if isinstance(error, CannotTell):
+-        return str(error)
++        return None
+     if isinstance(error, FileNotFoundError) and gone_sentence() is not None:

@@ -1,0 +1,11 @@
+{
+  "list": "The places of src/headrace that parse text into Python's syntax tree (ast.parse, ast.literal_eval of a string, the built-in compile), each reviewed (design K8, F3, row C05b-16; the guard is tests/test_parse_entries.py). Python source of the repository is parsed only through utils.parse_python_ast, under the guard of parse_isolation; every other place is listed here with the reason it is not a road around that guard. One entry per place: the module (dotted, under src/headrace), the function (a dotted path from the module; a child script is named by the variable that holds its text), the road, the number of calls there, and the reason.",
+  "allowed": [
+    {"module": "utils", "function": "_serve_parse_request", "road": "ast.parse", "calls": 1, "reason": "the large-stack thread's parse on 3.10, served only for utils.parse_python_ast after its guard"},
+    {"module": "utils", "function": "parse_python_ast", "road": "ast.parse", "calls": 2, "reason": "the one entry of Python's parse, each call after parse_isolation.guard"},
+    {"module": "parse_isolation", "function": "CHILD_SCRIPT.parse", "road": "ast.parse", "calls": 1, "reason": "the trial parse inside the child process the guard starts, under its time and memory limits"},
+    {"module": "checkers.unused_imports", "function": "_string_annotation_names", "road": "ast.parse", "calls": 1, "reason": "a string annotation of at most STRING_ANNOTATION_MAX (1,000) characters read as an expression, from a tree the guard already let through"},
+    {"module": "graph_validate", "function": "_choices", "road": "ast.literal_eval", "calls": 1, "reason": "the validator's own message about the schema's constants, not repository source"},
+    {"module": "graph_validate", "function": "breach_words", "road": "ast.literal_eval", "calls": 1, "reason": "the validator's own message about the schema's constants, not repository source"}
+  ]
+}

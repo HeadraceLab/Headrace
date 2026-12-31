@@ -1,0 +1,17 @@
+Behaviour: the RuleUI page shows the built-in limits, not those in effect (FU B3)
+Tests: tests/test_state_grid.py tests/test_state_grid_pairs.py
+Row: plant (class A), the lead's ruling on the guards review
+
+diff --git a/src/headrace/rule_ui.py b/src/headrace/rule_ui.py
+index 11666278..e206a4ef 100644
+--- a/src/headrace/rule_ui.py
++++ b/src/headrace/rule_ui.py
+@@ -489,7 +489,7 @@ class RuleUI:
+     
+     def _html_size_form(self, config: dict) -> str:
+         s = self._section(config, 'size')
+-        rows = [(label, f"size_{key}", s.get(key, DEFAULT_SIZE[key])) for label, key in
++        rows = [(label, f"size_{key}", DEFAULT_SIZE[key]) for label, key in
+                 (("Max file lines", "max_file_lines"), ("Max function lines", "max_function_lines"),
+                  ("Max class methods", "max_class_methods"))]
+         return f'<div class="card"><h2>Size limits</h2><table>{self._html_rows(rows)}</table></div>'

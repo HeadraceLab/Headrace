@@ -1,0 +1,13 @@
+# The hook definition for the pre-commit framework: the same check as `headrace hooks install` installs, run once per
+# commit on the staged content, which the command reads from the index itself. verbose: the framework shows a passing
+# hook's output only then, and the output names the checks that could not measure a staged file. always_run: the
+# framework otherwise skips the hook for a commit that only deletes files, which can close a dependency cycle.
+- id: headrace
+  name: Headrace architecture check
+  entry: headrace pre-commit --staged
+  language: python
+  pass_filenames: false
+  always_run: true
+  stages: [pre-commit]
+  minimum_pre_commit_version: "3.2.0"
+  verbose: true

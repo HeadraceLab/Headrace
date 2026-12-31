@@ -1,0 +1,32 @@
+{
+ "list": "The places of src/headrace where a regular expression is built from text that is not a constant of the program (the guard tests/test_regex_sources.py finds them; its docstring gives the rule). One entry per site: the module under src/headrace, the function and the reason. A regex the repository writes is admitted and run in repository_regex alone; every other entry builds a product pattern from the package's own tables or from re.escape'd names. An entry is added only with the reason why the site cannot run a pattern the repository chose; removing one is free.",
+ "entries": [
+  {"module": "checkers/dangerous_calls/cpp_values.py", "function": "_cpp_built", "reason": "a product pattern with one re.escape'd variable name of the file"},
+  {"module": "checkers/dangerous_calls/cpp_values.py", "function": "_cpp_statements_of", "reason": "a product pattern (its caller's constant) with one re.escape'd variable name of the file"},
+  {"module": "checkers/dangerous_calls/csharp.py", "function": "_CsharpUses.calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/csharp.py", "function": "_CsharpUses.calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/csharp.py", "function": "_CsharpUses.constructions", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/csharp.py", "function": "_CsharpUses.constructions", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/csharp.py", "function": "_csharp_formatter_type", "reason": "the BinaryFormatter pattern _CsharpUses built from re.escape'd names (above)"},
+  {"module": "checkers/dangerous_calls/go_jvm.py", "function": "_GoJvmCalls._go_calls", "reason": "an re.escape'd import name of the file before the package's own call names"},
+  {"module": "checkers/dangerous_calls/go_jvm.py", "function": "_GoJvmCalls._jvm_calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/go_jvm.py", "function": "_GoJvmCalls._jvm_calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/go_jvm.py", "function": "_GoJvmCalls._jvm_calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/js.py", "function": "_JsCalls._child_process_calls", "reason": "an re.escape'd binding of child_process the file names"},
+  {"module": "checkers/dangerous_calls/local_values.py", "function": "LocalValues._head", "reason": "the package's own pattern of the family's grammar (function_heads or member_heads, chosen by the kind asked)"},
+  {"module": "checkers/dangerous_calls/local_values.py", "function": "LocalValues._forms", "reason": "the grammar's own declaration forms with one re.escape'd name of the file put in"},
+  {"module": "checkers/dangerous_calls/local_values.py", "function": "LocalValues._forms.made", "reason": "the grammar's own assignment and not-followed forms with one re.escape'd name of the file put in (as a member too, behind the grammar's own member prefix)"},
+  {"module": "checkers/dangerous_calls/rust.py", "function": "_RustCalls._rust_calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/rust.py", "function": "_RustCalls._rust_calls", "reason": "names the file binds (its imports, aliases, declared types) joined as re.escape'd alternatives into a product pattern: literal text only, one pass per name"},
+  {"module": "checkers/dangerous_calls/swift.py", "function": "_SwiftCalls._swift_processes", "reason": "an re.escape'd variable name the file assigns a Process to"},
+  {"module": "checkers/dependency_packages.py", "function": "_DependencyPackages._matches", "reason": "the family row's package_kind_prefix, a pattern the table of languages writes (PHP's function: and const:, C#'s static:, Swift's kind up to its first colon), never text of the repository; tried once from the start of an import name, one pass"},
+  {"module": "c_family_syntax.py", "function": "_cf_name_pattern", "reason": "the package's own identifier patterns (_CF_NAME, _JAVA_NAME), called at import only"},
+  {"module": "content_hash.py", "function": "_token_pattern", "reason": "the package's own token patterns per language, built at import"},
+  {"module": "core_second_opinion_closed.py", "function": "_taken", "reason": "the package's own table of harmless options (Program.patterns), written in the module"},
+  {"module": "js_scan.py", "function": "_js_import_matches", "reason": "the package's own keyword patterns (_JS_IMPORT_PATTERNS)"},
+  {"module": "json_schema_subset.py", "function": "_pattern", "reason": "the pattern keywords of the package's own JSON schemas"},
+  {"module": "source_masking.py", "function": "_lexicon_pattern", "reason": "the package's own lexicon tables, built at import"},
+  {"module": "repository_regex.py", "function": "admitted_regex", "reason": "the one place: a regex the repository writes compiled to be admitted (nothing runs it unbounded)"},
+  {"module": "repository_regex.py", "function": "search_written", "reason": "the one place: a regex the repository writes compiled to check it before the limited child runs it"}
+ ]
+}

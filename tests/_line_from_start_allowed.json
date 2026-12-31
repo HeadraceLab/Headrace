@@ -1,0 +1,7 @@
+{
+  "list": "The functions of src/headrace that count the line breaks of a text from its start (text.count(\"\\n\", 0, offset)), each reviewed: the count is linear once, and quadratic when it runs for every item of a file (the guard tests/test_linear_scans.py finds them; line R-D, branch repair/rd3, finding C10-4). One entry per function: the module (dotted, under src/headrace), the function and the reason it runs a bounded number of times per file.",
+  "allowed": [
+    {"module": "source_closure", "function": "unclosed_structure", "reason": "once a file: the line of the one note that the file's code does not close"},
+    {"module": "checkers.naming_languages", "function": "symbols_namespace_line", "reason": "only for a C++ namespace segment that is not a word, once a distinct segment, after the search that finds it from the start, which costs the same"}
+  ]
+}

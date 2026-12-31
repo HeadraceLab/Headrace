@@ -1,0 +1,11 @@
+---
+title: "Counting a basket"
+vignette: >
+  %\VignetteIndexEntry{Counting a basket}
+  %\VignetteEngine{knitr::rmarkdown}
+---
+
+```{r}
+library(tally)
+basket_total(c(1, 2, 3))
+```
